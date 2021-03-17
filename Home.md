@@ -262,3 +262,10 @@
     Checks whether the type conforms to the given protocol.
   - [swift\_conformsToProtocol(metadata:​protocol:​)](./swift_conformsToProtocol\(metadata:protocol:\)):
     Checks whether the type conforms to the given protocol.
+
+# Global Variables
+
+  - [protocols](./protocols):
+    The list of all protocols this program has loaded.
+  - [types](./types):
+    The list of all protocols this program has loaded.

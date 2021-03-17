@@ -96,6 +96,14 @@
 </details>
 
 <details>
+<summary>Global Variables</summary>
+
+  - [protocols](./protocols)
+  - [types](./types)
+
+</details>
+
+<details>
 <summary>Global Functions</summary>
 
   - [container(for:)](./container\(for:\))
