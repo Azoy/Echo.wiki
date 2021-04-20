@@ -112,6 +112,7 @@
   - [reflectEnum(\_:)](./reflectEnum\(_:\))
   - [reflectStruct(\_:)](./reflectStruct\(_:\))
   - [swift\_allocBox(for:)](./swift_allocBox\(for:\))
+  - [swift\_allocObject(for:size:alignment:)](./swift_allocObject\(for:size:alignment:\))
   - [swift\_conformsToProtocol(metadata:protocol:)](./swift_conformsToProtocol\(metadata:protocol:\))
   - [swift\_conformsToProtocol(type:protocol:)](./swift_conformsToProtocol\(type:protocol:\))
   - [swift\_getTypeName(for:qualified:)](./swift_getTypeName\(for:qualified:\))

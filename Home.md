@@ -252,6 +252,8 @@
     Given an `Any` value, return the container that represents the value.
   - [swift\_allocBox(for:​)](./swift_allocBox\(for:\))
   - [swift\_allocBox(for:​)](./swift_allocBox\(for:\))
+  - [swift\_allocObject(for:​size:​alignment:​)](./swift_allocObject\(for:size:alignment:\)):
+    Allocates a new reference counted class instance.
   - [swift\_getTypeName(for:​qualified:​)](./swift_getTypeName\(for:qualified:\)):
     Gets the types name, either qualified (full name representation), or non
     qualified (just the type name).
