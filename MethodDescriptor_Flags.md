@@ -3,7 +3,7 @@
 Flags that describe a method descriptor.
 
 ``` swift
-public struct Flags
+public struct Flags 
 ```
 
 ## Properties
@@ -13,7 +13,7 @@ public struct Flags
 Flags as represented in bits.
 
 ``` swift
-let bits: UInt32
+public let bits: UInt32
 ```
 
 ### `kind`
@@ -21,7 +21,7 @@ let bits: UInt32
 The kind of method this is.
 
 ``` swift
-var kind: Kind
+public var kind: Kind 
 ```
 
 ### `isInstance`
@@ -29,7 +29,7 @@ var kind: Kind
 Whether or not this method is an instance method.
 
 ``` swift
-var isInstance: Bool
+public var isInstance: Bool 
 ```
 
 ### `isDynamic`
@@ -37,5 +37,5 @@ var isInstance: Bool
 Whether or not this method is dynamic.
 
 ``` swift
-var isDynamic: Bool
+public var isDynamic: Bool 
 ```

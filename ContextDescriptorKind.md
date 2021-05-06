@@ -3,7 +3,7 @@
 A discriminator to determine what type of context a descriptor is.
 
 ``` swift
-public enum ContextDescriptorKind
+public enum ContextDescriptorKind: Int 
 ```
 
 ## Inheritance
@@ -15,47 +15,47 @@ public enum ContextDescriptorKind
 ### `module`
 
 ``` swift
-case module
+case module = 0
 ```
 
 ### `` `extension` ``
 
 ``` swift
-case `extension`
+case `extension` = 1
 ```
 
 ### `anonymous`
 
 ``` swift
-case anonymous
+case anonymous = 2
 ```
 
 ### `` `protocol` ``
 
 ``` swift
-case `protocol`
+case `protocol` = 3
 ```
 
 ### `opaqueType`
 
 ``` swift
-case opaqueType
+case opaqueType = 4
 ```
 
 ### `` `class` ``
 
 ``` swift
-case `class`
+case `class` = 16
 ```
 
 ### `` `struct` ``
 
 ``` swift
-case `struct`
+case `struct` = 17
 ```
 
 ### `` `enum` ``
 
 ``` swift
-case `enum`
+case `enum` = 18
 ```

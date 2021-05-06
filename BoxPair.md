@@ -5,7 +5,7 @@ When you allocate a new box, you're given a pointer to the heap object
 along with a pointer to the value inside the heap object.
 
 ``` swift
-public struct BoxPair
+public struct BoxPair 
 ```
 
 ## Properties
@@ -15,7 +15,7 @@ public struct BoxPair
 A pointer to the allocated heap object.
 
 ``` swift
-let heapObj: UnsafePointer<HeapObject>
+public let heapObj: UnsafePointer<HeapObject>
 ```
 
 ### `buffer`
@@ -23,5 +23,5 @@ let heapObj: UnsafePointer<HeapObject>
 A pointer to the value inside the heap object.
 
 ``` swift
-let buffer: UnsafeRawPointer
+public let buffer: UnsafeRawPointer
 ```

@@ -3,7 +3,7 @@
 The flags that represent some function parameter.
 
 ``` swift
-public struct ParamFlags
+public struct ParamFlags 
 ```
 
 ## Properties
@@ -13,7 +13,7 @@ public struct ParamFlags
 Flags as represented in bits.
 
 ``` swift
-let bits: UInt32
+public let bits: UInt32
 ```
 
 ### `valueOwnership`
@@ -21,7 +21,7 @@ let bits: UInt32
 The value ownership kind for this parameter.
 
 ``` swift
-var valueOwnership: ValueOwnership
+public var valueOwnership: ValueOwnership 
 ```
 
 ### `isVariadic`
@@ -29,7 +29,7 @@ var valueOwnership: ValueOwnership
 Whether or not this parameter is variadic. E.g. Int...
 
 ``` swift
-var isVariadic: Bool
+public var isVariadic: Bool 
 ```
 
 ### `isAutoclosure`
@@ -37,5 +37,5 @@ var isVariadic: Bool
 Whether or not this parameter is marked @autoclosure
 
 ``` swift
-var isAutoclosure: Bool
+public var isAutoclosure: Bool 
 ```

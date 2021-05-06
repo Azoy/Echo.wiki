@@ -3,7 +3,7 @@
 A discriminator that determines what type of metadata this is.
 
 ``` swift
-public enum MetadataKind
+public enum MetadataKind: Int 
 ```
 
 ## Inheritance
@@ -15,89 +15,89 @@ public enum MetadataKind
 ### `` `class` ``
 
 ``` swift
-case `class`
+case `class` = 0
 ```
 
 ### `` `struct` ``
 
 ``` swift
-case `struct`
+case `struct` = 512
 ```
 
 ### `` `enum` ``
 
 ``` swift
-case `enum`
+case `enum` = 513
 ```
 
 ### `optional`
 
 ``` swift
-case optional
+case optional = 514
 ```
 
 ### `foreignClass`
 
 ``` swift
-case foreignClass
+case foreignClass = 515
 ```
 
 ### `opaque`
 
 ``` swift
-case opaque
+case opaque = 768
 ```
 
 ### `tuple`
 
 ``` swift
-case tuple
+case tuple = 769
 ```
 
 ### `function`
 
 ``` swift
-case function
+case function = 770
 ```
 
 ### `existential`
 
 ``` swift
-case existential
+case existential = 771
 ```
 
 ### `metatype`
 
 ``` swift
-case metatype
+case metatype = 772
 ```
 
 ### `objcClassWrapper`
 
 ``` swift
-case objcClassWrapper
+case objcClassWrapper = 773
 ```
 
 ### `existentialMetatype`
 
 ``` swift
-case existentialMetatype
+case existentialMetatype = 774
 ```
 
 ### `heapLocalVariable`
 
 ``` swift
-case heapLocalVariable
+case heapLocalVariable = 1024
 ```
 
 ### `heapGenericLocalVariable`
 
 ``` swift
-case heapGenericLocalVariable
+case heapGenericLocalVariable = 1280
 ```
 
 ### `errorObject`
 
 ``` swift
-case errorObject
+case errorObject = 1281
 ```

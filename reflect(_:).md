@@ -3,7 +3,7 @@
 The main entry point to grab type metadata from some metatype.
 
 ``` swift
-public func reflect(_ type: Any.Type) -> Metadata
+public func reflect(_ type: Any.Type) -> Metadata 
 ```
 
 ## Parameters
@@ -19,7 +19,7 @@ public func reflect(_ type: Any.Type) -> Metadata
 The main entry point to grab type metadata from some instance.
 
 ``` swift
-public func reflect(_ instance: Any) -> Metadata
+public func reflect(_ instance: Any) -> Metadata 
 ```
 
 ## Parameters

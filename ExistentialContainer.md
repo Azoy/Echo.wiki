@@ -5,7 +5,7 @@ class with information of what the type it's containing is, and the witness
 tables needed that the existential (protocol) is.
 
 ``` swift
-public struct ExistentialContainer
+public struct ExistentialContainer 
 ```
 
 ABI Stability: Stable since the following
@@ -23,7 +23,7 @@ ABI Stability: Stable since the following
 The base any existential, also known as Any.
 
 ``` swift
-var base: AnyExistentialContainer
+public var base: AnyExistentialContainer
 ```
 
 ### `witnessTable`
@@ -31,5 +31,5 @@ var base: AnyExistentialContainer
 A pointer to the witness table.
 
 ``` swift
-var witnessTable: WitnessTable
+public var witnessTable: WitnessTable
 ```

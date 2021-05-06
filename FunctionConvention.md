@@ -3,7 +3,7 @@
 A discriminator to determine what calling convention a function has.
 
 ``` swift
-public enum FunctionConvention
+public enum FunctionConvention: UInt8 
 ```
 
 ## Inheritance
@@ -15,23 +15,23 @@ public enum FunctionConvention
 ### `swift`
 
 ``` swift
-case swift
+case swift = 0
 ```
 
 ### `block`
 
 ``` swift
-case block
+case block = 1
 ```
 
 ### `thin`
 
 ``` swift
-case thin
+case thin = 2
 ```
 
 ### `c`
 
 ``` swift
-case c
+case c = 3
 ```

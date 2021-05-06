@@ -4,7 +4,7 @@ The value witness table for enums that have enum specific value witness
 functions.
 
 ``` swift
-public struct EnumValueWitnessTable: LayoutWrapper
+public struct EnumValueWitnessTable: LayoutWrapper 
 ```
 
 ABI Stability: Stable since the following
@@ -17,7 +17,7 @@ ABI Stability: Stable since the following
 
 ## Inheritance
 
-`LayoutWrapper`
+[`LayoutWrapper`](./LayoutWrapper)
 
 ## Properties
 
@@ -26,7 +26,7 @@ ABI Stability: Stable since the following
 The base value witness table.
 
 ``` swift
-var vwt: ValueWitnessTable
+public var vwt: ValueWitnessTable 
 ```
 
 ## Methods
@@ -37,7 +37,7 @@ Given an instance of an enum, retrieve the "tag", the number that
 determines which case is currently being inhabited.
 
 ``` swift
-public func getEnumTag(for instance: UnsafeRawPointer) -> UInt32
+public func getEnumTag(for instance: UnsafeRawPointer) -> UInt32 
 ```
 
 #### Parameters
@@ -53,7 +53,9 @@ The tag number for which case is being inhabited.
 Given an instance of an enum, destructively remove the payload.
 
 ``` swift
-public func destructiveProjectEnumData(for instance: UnsafeMutableRawPointer)
+public func destructiveProjectEnumData(
+    for instance: UnsafeMutableRawPointer
+  ) 
 ```
 
 #### Parameters
@@ -66,7 +68,10 @@ Given an instance of an enum and a case tag, destructively inject the tag
 into the enum instance.
 
 ``` swift
-public func destructiveInjectEnumTag(for instance: UnsafeMutableRawPointer, tag: UInt32)
+public func destructiveInjectEnumTag(
+    for instance: UnsafeMutableRawPointer,
+    tag: UInt32
+  ) 
 ```
 
 #### Parameters

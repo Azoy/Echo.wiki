@@ -4,7 +4,7 @@ An anonymous descriptor describes a context which is anonymous, like a
 function or a private declaration will have an anonymous parent context.
 
 ``` swift
-public struct AnonymousDescriptor: ContextDescriptor, LayoutWrapper
+public struct AnonymousDescriptor: ContextDescriptor, LayoutWrapper 
 ```
 
 ABI Stability:
@@ -17,14 +17,14 @@ ABI Stability:
 
 ## Inheritance
 
-[`ContextDescriptor`](./ContextDescriptor), `LayoutWrapper`
+[`ContextDescriptor`](./ContextDescriptor), [`LayoutWrapper`](./LayoutWrapper)
 
 ## Properties
 
 ### `ptr`
 
 ``` swift
-let ptr: UnsafeRawPointer
+public let ptr: UnsafeRawPointer
 ```
 
 ### `anonymousFlags`
@@ -32,7 +32,7 @@ let ptr: UnsafeRawPointer
 The specific flags that describe an anonymous descriptor.
 
 ``` swift
-var anonymousFlags: Flags
+public var anonymousFlags: Flags 
 ```
 
 ### `mangledName`
@@ -40,5 +40,5 @@ var anonymousFlags: Flags
 The trailing mangled name for the anonymous context.
 
 ``` swift
-var mangledName: String?
+public var mangledName: String? 
 ```

@@ -4,7 +4,7 @@ The main entry point to grab an `enum`'s metadata from some metatype that
 represents a `enum`.
 
 ``` swift
-public func reflectEnum(_ type: Any.Type) -> EnumMetadata?
+public func reflectEnum(_ type: Any.Type) -> EnumMetadata? 
 ```
 
 ## Parameters
@@ -20,7 +20,7 @@ public func reflectEnum(_ type: Any.Type) -> EnumMetadata?
 The main entry point to grab a `enum`'s metadata from some instance.
 
 ``` swift
-public func reflectEnum(_ instance: Any) -> EnumMetadata?
+public func reflectEnum(_ instance: Any) -> EnumMetadata? 
 ```
 
 ## Parameters

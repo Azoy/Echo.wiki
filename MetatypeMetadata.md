@@ -4,7 +4,7 @@ The metadata structure that represents a metatype wrapping some instance
 type.
 
 ``` swift
-public struct MetatypeMetadata: Metadata, LayoutWrapper
+public struct MetatypeMetadata: Metadata, LayoutWrapper 
 ```
 
 ABI Stability: Unstable across all platforms
@@ -17,7 +17,7 @@ ABI Stability: Unstable across all platforms
 
 ## Inheritance
 
-`LayoutWrapper`, [`Metadata`](./Metadata)
+[`Metadata`](./Metadata), [`LayoutWrapper`](./LayoutWrapper)
 
 ## Properties
 
@@ -26,7 +26,7 @@ ABI Stability: Unstable across all platforms
 Backing metatype metadata pointer.
 
 ``` swift
-let ptr: UnsafeRawPointer
+public let ptr: UnsafeRawPointer
 ```
 
 ### `instanceType`
@@ -34,7 +34,7 @@ let ptr: UnsafeRawPointer
 The instance type that this metatype wraps.
 
 ``` swift
-var instanceType: Any.Type
+public var instanceType: Any.Type 
 ```
 
 ### `instanceMetadata`
@@ -42,5 +42,5 @@ var instanceType: Any.Type
 The metadata for the instance type this metatype wraps.
 
 ``` swift
-var instanceMetadata: Metadata
+public var instanceMetadata: Metadata 
 ```

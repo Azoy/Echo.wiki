@@ -3,7 +3,7 @@
 A record that describes a single stored property or an enum case.
 
 ``` swift
-public struct FieldRecord: LayoutWrapper
+public struct FieldRecord: LayoutWrapper 
 ```
 
 ABI Stability: Stable since the following
@@ -16,7 +16,7 @@ ABI Stability: Stable since the following
 
 ## Inheritance
 
-`LayoutWrapper`
+[`LayoutWrapper`](./LayoutWrapper)
 
 ## Properties
 
@@ -25,7 +25,7 @@ ABI Stability: Stable since the following
 The flags that describe this field record.
 
 ``` swift
-var flags: Flags
+public var flags: Flags 
 ```
 
 ### `hasMangledTypeName`
@@ -34,7 +34,7 @@ Whether or not this record has a mangled type name that describes the
 fields type.
 
 ``` swift
-var hasMangledTypeName: Bool
+public var hasMangledTypeName: Bool 
 ```
 
 ### `mangledTypeName`
@@ -42,7 +42,7 @@ var hasMangledTypeName: Bool
 The mangled type name that demangles to the field's type.
 
 ``` swift
-var mangledTypeName: UnsafeRawPointer
+public var mangledTypeName: UnsafeRawPointer 
 ```
 
 Note: Use this in combination with metadata's type(of:) method to get a
@@ -59,7 +59,7 @@ let fieldType = metadata.type(of: field.mangledTypeName)
 The name of the field.
 
 ``` swift
-var name: String
+public var name: String 
 ```
 
 ### `referenceStorage`
@@ -67,5 +67,5 @@ var name: String
 The reference storage modifer on this field, if any.
 
 ``` swift
-var referenceStorage: ReferenceStorageKind
+public var referenceStorage: ReferenceStorageKind 
 ```

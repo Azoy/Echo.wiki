@@ -4,7 +4,7 @@ The metadata structure that represents some existential type, mainly
 `protocol`s, in Swift.
 
 ``` swift
-public struct ExistentialMetadata: Metadata, LayoutWrapper
+public struct ExistentialMetadata: Metadata, LayoutWrapper 
 ```
 
 ABI Stability: Unstable across all platforms
@@ -17,7 +17,7 @@ ABI Stability: Unstable across all platforms
 
 ## Inheritance
 
-`LayoutWrapper`, [`Metadata`](./Metadata)
+[`Metadata`](./Metadata), [`LayoutWrapper`](./LayoutWrapper)
 
 ## Properties
 
@@ -26,7 +26,7 @@ ABI Stability: Unstable across all platforms
 Backing existential metadata pointer.
 
 ``` swift
-let ptr: UnsafeRawPointer
+public let ptr: UnsafeRawPointer
 ```
 
 ### `flags`
@@ -34,7 +34,7 @@ let ptr: UnsafeRawPointer
 The flags specific to existential metadata.
 
 ``` swift
-var flags: Flags
+public var flags: Flags 
 ```
 
 ### `numProtocols`
@@ -42,7 +42,7 @@ var flags: Flags
 The number of protocols that compose this existential type.
 
 ``` swift
-var numProtocols: Int
+public var numProtocols: Int 
 ```
 
 ### `superclass`
@@ -50,7 +50,7 @@ var numProtocols: Int
 The superclass type that this existential is constrained to, if any.
 
 ``` swift
-var superclass: Any.Type?
+public var superclass: Any.Type? 
 ```
 
 ### `superclassMetadata`
@@ -58,7 +58,7 @@ var superclass: Any.Type?
 The superclass metadata that this existential is constrained to, if any.
 
 ``` swift
-var superclassMetadata: Metadata?
+public var superclassMetadata: Metadata? 
 ```
 
 ### `protocols`
@@ -66,5 +66,5 @@ var superclassMetadata: Metadata?
 An array of protocols that make up this existential.
 
 ``` swift
-var protocols: [ProtocolDescriptor]
+public var protocols: [ProtocolDescriptor] 
 ```

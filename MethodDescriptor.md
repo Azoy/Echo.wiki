@@ -3,12 +3,12 @@
 Structure that describes a class or protocol method.
 
 ``` swift
-public struct MethodDescriptor: LayoutWrapper
+public struct MethodDescriptor: LayoutWrapper 
 ```
 
 ## Inheritance
 
-`LayoutWrapper`
+[`LayoutWrapper`](./LayoutWrapper)
 
 ## Properties
 
@@ -17,5 +17,5 @@ public struct MethodDescriptor: LayoutWrapper
 Flags that describe this method descriptor.
 
 ``` swift
-var flags: Flags
+public var flags: Flags 
 ```

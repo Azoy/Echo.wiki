@@ -3,7 +3,7 @@
 The specific flags that describe an anonymous descriptor.
 
 ``` swift
-public struct Flags
+public struct Flags 
 ```
 
 ## Properties
@@ -13,7 +13,7 @@ public struct Flags
 Flags as represented in bits.
 
 ``` swift
-let bits: UInt16
+public let bits: UInt16
 ```
 
 ### `hasMangledName`
@@ -22,5 +22,5 @@ Whether or not this anonymous descriptor has a trailing mangled name
 to debug the context.
 
 ``` swift
-var hasMangledName: Bool
+public var hasMangledName: Bool 
 ```

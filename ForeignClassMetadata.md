@@ -4,12 +4,12 @@ The metadata structure that represents a foreign reference counted object
 from another language that Swift observes.
 
 ``` swift
-public struct ForeignClassMetadata: Metadata, LayoutWrapper
+public struct ForeignClassMetadata: Metadata, LayoutWrapper 
 ```
 
 ## Inheritance
 
-`LayoutWrapper`, [`Metadata`](./Metadata)
+[`Metadata`](./Metadata), [`LayoutWrapper`](./LayoutWrapper)
 
 ## Properties
 
@@ -18,5 +18,5 @@ public struct ForeignClassMetadata: Metadata, LayoutWrapper
 Backing foreign class metadata pointer.
 
 ``` swift
-let ptr: UnsafeRawPointer
+public let ptr: UnsafeRawPointer
 ```

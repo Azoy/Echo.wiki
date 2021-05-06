@@ -3,7 +3,7 @@
 The metadata structure that represents a tuple type in Swift.
 
 ``` swift
-public struct TupleMetadata: Metadata, LayoutWrapper
+public struct TupleMetadata: Metadata, LayoutWrapper 
 ```
 
 ABI Stability: Unstable across all platforms
@@ -16,7 +16,7 @@ ABI Stability: Unstable across all platforms
 
 ## Inheritance
 
-`LayoutWrapper`, [`Metadata`](./Metadata)
+[`Metadata`](./Metadata), [`LayoutWrapper`](./LayoutWrapper)
 
 ## Properties
 
@@ -25,7 +25,7 @@ ABI Stability: Unstable across all platforms
 Backing tuple metadata pointer.
 
 ``` swift
-let ptr: UnsafeRawPointer
+public let ptr: UnsafeRawPointer
 ```
 
 ### `numElements`
@@ -33,7 +33,7 @@ let ptr: UnsafeRawPointer
 The number of elements in this tuple.
 
 ``` swift
-var numElements: Int
+public var numElements: Int 
 ```
 
 ### `labels`
@@ -41,7 +41,7 @@ var numElements: Int
 An array of labels for each element in this tuple.
 
 ``` swift
-var labels: [String]
+public var labels: [String] 
 ```
 
 ### `elements`
@@ -50,5 +50,5 @@ An array of elements that describe each tuple more in depth, including
 offset and type.
 
 ``` swift
-var elements: [Element]
+public var elements: [Element] 
 ```

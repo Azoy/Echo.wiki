@@ -6,7 +6,7 @@ type layout information about the type including size, stride, and
 alignment.
 
 ``` swift
-public struct ValueWitnessTable: LayoutWrapper
+public struct ValueWitnessTable: LayoutWrapper 
 ```
 
 ABI Stability: Stable since the following
@@ -19,7 +19,7 @@ ABI Stability: Stable since the following
 
 ## Inheritance
 
-`LayoutWrapper`
+[`LayoutWrapper`](./LayoutWrapper)
 
 ## Properties
 
@@ -28,7 +28,7 @@ ABI Stability: Stable since the following
 The size in bytes that this type represents in memory.
 
 ``` swift
-var size: Int
+public var size: Int 
 ```
 
 ### `stride`
@@ -37,7 +37,7 @@ The required size in bytes needed to represent an element if this type
 were in an array.
 
 ``` swift
-var stride: Int
+public var stride: Int 
 ```
 
 ### `flags`
@@ -45,7 +45,7 @@ var stride: Int
 The flags describing this value witness table.
 
 ``` swift
-var flags: Flags
+public var flags: Flags 
 ```
 
 ### `extraInhabitantCount`
@@ -53,7 +53,7 @@ var flags: Flags
 The number of extra inhabitants in this type.
 
 ``` swift
-var extraInhabitantCount: Int
+public var extraInhabitantCount: Int 
 ```
 
 ## Methods
@@ -64,7 +64,10 @@ Given a buffer an instance of the type in the source buffer, initialize
 the destination buffer with a copy of the source.
 
 ``` swift
-public func initializeBufferWithCopyOfBuffer(_ dest: UnsafeMutableRawPointer, _ source: UnsafeMutableRawPointer)
+public func initializeBufferWithCopyOfBuffer(
+    _ dest: UnsafeMutableRawPointer,
+    _ source: UnsafeMutableRawPointer
+  ) 
 ```
 
 #### Parameters
@@ -78,7 +81,7 @@ Given an instance of this type, destroy it. The resulting pointer is now
 an invalid instance.
 
 ``` swift
-public func destroy(_ value: UnsafeMutableRawPointer)
+public func destroy(_ value: UnsafeMutableRawPointer) 
 ```
 
 #### Parameters
@@ -91,7 +94,10 @@ Given an invalid instance of this type and a valid instance of this type,
 copy the source instance into the destination.
 
 ``` swift
-public func initializeWithCopy(_ dest: UnsafeMutableRawPointer, _ source: UnsafeMutableRawPointer)
+public func initializeWithCopy(
+    _ dest: UnsafeMutableRawPointer,
+    _ source: UnsafeMutableRawPointer
+  ) 
 ```
 
 #### Parameters
@@ -105,7 +111,10 @@ Given a valid instance of this type and another valid instance of this
 type, copy the contents from the source into the destination.
 
 ``` swift
-public func assignWithCopy(_ dest: UnsafeMutableRawPointer, _ source: UnsafeMutableRawPointer)
+public func assignWithCopy(
+    _ dest: UnsafeMutableRawPointer,
+    _ source: UnsafeMutableRawPointer
+  ) 
 ```
 
 #### Parameters
@@ -119,7 +128,10 @@ Given an invalid instance of this type and a valid instance of this type,
 initialize the destination by destroying the source instance.
 
 ``` swift
-public func initializeWithTake(_ dest: UnsafeMutableRawPointer, _ source: UnsafeMutableRawPointer)
+public func initializeWithTake(
+    _ dest: UnsafeMutableRawPointer,
+    _ source: UnsafeMutableRawPointer
+  ) 
 ```
 
 #### Parameters
@@ -134,7 +146,10 @@ type, copy the contents from the source instance into the destination
 while also destroying the source instance.
 
 ``` swift
-public func assignWithTake(_ dest: UnsafeMutableRawPointer, _ source: UnsafeMutableRawPointer)
+public func assignWithTake(
+    _ dest: UnsafeMutableRawPointer,
+    _ source: UnsafeMutableRawPointer
+  ) 
 ```
 
 #### Parameters
@@ -148,7 +163,10 @@ Given an instance of an enum case who has a single payload of this type,
 get the case tag of the enum.
 
 ``` swift
-public func getEnumTagSinglePayload(_ instance: UnsafeRawPointer, _ numEmptyCases: UInt32) -> UInt32
+public func getEnumTagSinglePayload(
+    _ instance: UnsafeRawPointer,
+    _ numEmptyCases: UInt32
+  ) -> UInt32 
 ```
 
 #### Parameters
@@ -166,7 +184,11 @@ Given some uninitialzed data of an enum case who has a single payload of
 this type, store the tag in the data.
 
 ``` swift
-public func storeEnumTagSinglePayload(_ instance: UnsafeMutableRawPointer, _ tag: UInt32, _ numEmptyCases: UInt32)
+public func storeEnumTagSinglePayload(
+    _ instance: UnsafeMutableRawPointer,
+    _ tag: UInt32,
+    _ numEmptyCases: UInt32
+  ) 
 ```
 
 #### Parameters

@@ -3,7 +3,7 @@
 The flags that describe some existential metadata.
 
 ``` swift
-public struct Flags
+public struct Flags 
 ```
 
 ## Properties
@@ -13,7 +13,7 @@ public struct Flags
 Flags as represented in bits.
 
 ``` swift
-let bits: UInt32
+public let bits: UInt32
 ```
 
 ### `numWitnessTables`
@@ -21,7 +21,7 @@ let bits: UInt32
 The number of witness tables that are needed for this existential.
 
 ``` swift
-var numWitnessTables: Int
+public var numWitnessTables: Int 
 ```
 
 ### `specialProtocol`
@@ -29,7 +29,7 @@ var numWitnessTables: Int
 The kind of special protocol this is.
 
 ``` swift
-var specialProtocol: SpecialProtocol
+public var specialProtocol: SpecialProtocol 
 ```
 
 ### `hasSuperclassConstraint`
@@ -37,7 +37,7 @@ var specialProtocol: SpecialProtocol
 Whether this existential has a superclass constraint.
 
 ``` swift
-var hasSuperclassConstraint: Bool
+public var hasSuperclassConstraint: Bool 
 ```
 
 ### `isClassConstraint`
@@ -45,5 +45,5 @@ var hasSuperclassConstraint: Bool
 Whether this existential is class constrained. E.g. AnyObject constraint.
 
 ``` swift
-var isClassConstraint: Bool
+public var isClassConstraint: Bool 
 ```

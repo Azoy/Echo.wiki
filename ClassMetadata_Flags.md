@@ -3,7 +3,7 @@
 The flags that describe some class metadata.
 
 ``` swift
-public struct Flags
+public struct Flags 
 ```
 
 ## Properties
@@ -13,7 +13,7 @@ public struct Flags
 Flags as represented in bits.
 
 ``` swift
-let bits: UInt32
+public let bits: UInt32
 ```
 
 ### `isSwiftPreStableABI`
@@ -21,7 +21,7 @@ let bits: UInt32
 Whether this class uses pre Swift 5.0 ABI.
 
 ``` swift
-var isSwiftPreStableABI: Bool
+public var isSwiftPreStableABI: Bool 
 ```
 
 ### `usesSwiftRefCounting`
@@ -29,7 +29,7 @@ var isSwiftPreStableABI: Bool
 Whether this class uses Swift's native reference counting mechanism.
 
 ``` swift
-var usesSwiftRefCounting: Bool
+public var usesSwiftRefCounting: Bool 
 ```
 
 ### `hasCustomObjCName`
@@ -37,5 +37,5 @@ var usesSwiftRefCounting: Bool
 Whether this class has a custom Objective-C name.
 
 ``` swift
-var hasCustomObjCName: Bool
+public var hasCustomObjCName: Bool 
 ```

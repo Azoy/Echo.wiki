@@ -6,7 +6,7 @@ exactly how a type conforms to a protocol and the functions needed to
 satisy a protocol requirement.
 
 ``` swift
-public struct WitnessTable: LayoutWrapper
+public struct WitnessTable: LayoutWrapper 
 ```
 
 > 
@@ -21,7 +21,7 @@ ABI Stability: Stable since the following
 
 ## Inheritance
 
-`LayoutWrapper`
+[`LayoutWrapper`](./LayoutWrapper)
 
 ## Properties
 
@@ -32,5 +32,5 @@ relationship for whatever type this witness table is representing, and
 the protocol that type conforms to.
 
 ``` swift
-var conformanceDescriptor: ConformanceDescriptor
+public var conformanceDescriptor: ConformanceDescriptor 
 ```

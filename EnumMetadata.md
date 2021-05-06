@@ -3,7 +3,7 @@
 The metadata structure that represents an `enum` type in Swift.
 
 ``` swift
-public struct EnumMetadata: TypeMetadata, LayoutWrapper
+public struct EnumMetadata: TypeMetadata, LayoutWrapper 
 ```
 
 ABI Stability: Stable since the following
@@ -16,7 +16,7 @@ ABI Stability: Stable since the following
 
 ## Inheritance
 
-`LayoutWrapper`, [`TypeMetadata`](./TypeMetadata)
+[`TypeMetadata`](./TypeMetadata), [`LayoutWrapper`](./LayoutWrapper)
 
 ## Properties
 
@@ -25,7 +25,7 @@ ABI Stability: Stable since the following
 Backing enum metadata pointer.
 
 ``` swift
-let ptr: UnsafeRawPointer
+public let ptr: UnsafeRawPointer
 ```
 
 ### `descriptor`
@@ -33,5 +33,5 @@ let ptr: UnsafeRawPointer
 The enum context descriptor that describes this enum.
 
 ``` swift
-var descriptor: EnumDescriptor
+public var descriptor: EnumDescriptor 
 ```

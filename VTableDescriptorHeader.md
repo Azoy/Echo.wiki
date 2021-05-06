@@ -4,12 +4,12 @@ Structure that helps in determining where the vtable for a class is within
 the type metadata and how many vtable entries there are.
 
 ``` swift
-public struct VTableDescriptorHeader: LayoutWrapper
+public struct VTableDescriptorHeader: LayoutWrapper 
 ```
 
 ## Inheritance
 
-`LayoutWrapper`
+[`LayoutWrapper`](./LayoutWrapper)
 
 ## Properties
 
@@ -18,7 +18,7 @@ public struct VTableDescriptorHeader: LayoutWrapper
 The offset to the vtable from the class metadata.
 
 ``` swift
-var offset: Int
+public var offset: Int 
 ```
 
 ### `size`
@@ -26,5 +26,5 @@ var offset: Int
 The number of vtable methods.
 
 ``` swift
-var size: Int
+public var size: Int 
 ```

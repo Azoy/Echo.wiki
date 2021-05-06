@@ -3,7 +3,7 @@
 A protocol descriptor that describes some protocol context.
 
 ``` swift
-public struct ProtocolDescriptor: ContextDescriptor, LayoutWrapper
+public struct ProtocolDescriptor: ContextDescriptor, LayoutWrapper 
 ```
 
 ABI Stability: Stable since the following
@@ -16,7 +16,7 @@ ABI Stability: Stable since the following
 
 ## Inheritance
 
-[`ContextDescriptor`](./ContextDescriptor), `LayoutWrapper`
+[`ContextDescriptor`](./ContextDescriptor), [`LayoutWrapper`](./LayoutWrapper)
 
 ## Properties
 
@@ -25,7 +25,7 @@ ABI Stability: Stable since the following
 Backing context descriptor pointer.
 
 ``` swift
-let ptr: UnsafeRawPointer
+public let ptr: UnsafeRawPointer
 ```
 
 ### `protocolFlags`
@@ -33,7 +33,7 @@ let ptr: UnsafeRawPointer
 The specific flags that describe a protocol descriptor.
 
 ``` swift
-var protocolFlags: Flags
+public var protocolFlags: Flags 
 ```
 
 ### `name`
@@ -41,7 +41,7 @@ var protocolFlags: Flags
 The name of this protocol.
 
 ``` swift
-var name: String
+public var name: String 
 ```
 
 ### `numRequirementsInSignature`
@@ -49,7 +49,7 @@ var name: String
 The number of generic requirements in this protocol's signature.
 
 ``` swift
-var numRequirementsInSignature: Int
+public var numRequirementsInSignature: Int 
 ```
 
 ### `numRequirements`
@@ -57,7 +57,7 @@ var numRequirementsInSignature: Int
 The number of protocol requirements this protocol defines.
 
 ``` swift
-var numRequirements: Int
+public var numRequirements: Int 
 ```
 
 ### `associatedTypeNames`
@@ -65,7 +65,7 @@ var numRequirements: Int
 A string of all associatedtype names.
 
 ``` swift
-var associatedTypeNames: String
+public var associatedTypeNames: String 
 ```
 
 ### `requirementSignature`
@@ -73,7 +73,7 @@ var associatedTypeNames: String
 An array of all the generic requirements in this protocol's signature.
 
 ``` swift
-var requirementSignature: [GenericRequirementDescriptor]
+public var requirementSignature: [GenericRequirementDescriptor] 
 ```
 
 ### `requirements`
@@ -81,5 +81,5 @@ var requirementSignature: [GenericRequirementDescriptor]
 An array of all the protocol requirements this protocol defines.
 
 ``` swift
-var requirements: [ProtocolRequirement]
+public var requirements: [ProtocolRequirement] 
 ```

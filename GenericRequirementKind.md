@@ -4,7 +4,7 @@ A discriminator to determine what kind of requirement a generic requirement
 is.
 
 ``` swift
-public enum GenericRequirementKind
+public enum GenericRequirementKind: UInt8 
 ```
 
 ## Inheritance
@@ -16,29 +16,29 @@ public enum GenericRequirementKind
 ### `` `protocol` ``
 
 ``` swift
-case `protocol`
+case `protocol` = 0x0
 ```
 
 ### `sameType`
 
 ``` swift
-case sameType
+case sameType = 0x1
 ```
 
 ### `baseClass`
 
 ``` swift
-case baseClass
+case baseClass = 0x2
 ```
 
 ### `sameConformance`
 
 ``` swift
-case sameConformance
+case sameConformance = 0x3
 ```
 
 ### `layout`
 
 ``` swift
-case layout
+case layout = 0x1F
 ```

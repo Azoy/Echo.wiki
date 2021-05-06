@@ -4,7 +4,7 @@ A discriminator to determine what kind of initialization this metadata goes
 through, if any.
 
 ``` swift
-public enum MetadataInitializationKind
+public enum MetadataInitializationKind: UInt16 
 ```
 
 ## Inheritance
@@ -16,17 +16,17 @@ public enum MetadataInitializationKind
 ### `none`
 
 ``` swift
-case none
+case none = 0
 ```
 
 ### `singleton`
 
 ``` swift
-case singleton
+case singleton = 1
 ```
 
 ### `foreign`
 
 ``` swift
-case foreign
+case foreign = 2
 ```

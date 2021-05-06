@@ -3,7 +3,7 @@
 An enum descriptor that describes some enum context.
 
 ``` swift
-public struct EnumDescriptor: TypeContextDescriptor, LayoutWrapper
+public struct EnumDescriptor: TypeContextDescriptor, LayoutWrapper 
 ```
 
 ABI Stability: Stable since the following
@@ -16,7 +16,7 @@ ABI Stability: Stable since the following
 
 ## Inheritance
 
-`LayoutWrapper`, [`TypeContextDescriptor`](./TypeContextDescriptor)
+[`TypeContextDescriptor`](./TypeContextDescriptor), [`LayoutWrapper`](./LayoutWrapper)
 
 ## Properties
 
@@ -25,7 +25,7 @@ ABI Stability: Stable since the following
 Backing context descriptor pointer.
 
 ``` swift
-let ptr: UnsafeRawPointer
+public let ptr: UnsafeRawPointer
 ```
 
 ### `numPayloadCases`
@@ -34,7 +34,7 @@ The number of enum cases which have payloads (associated types).
 Ex. case number(Int)
 
 ``` swift
-var numPayloadCases: Int
+public var numPayloadCases: Int 
 ```
 
 ### `payloadSizeOffset`
@@ -43,7 +43,7 @@ The payload size offset is the number of words from the metadata pointer
 to the payload size, if any.
 
 ``` swift
-var payloadSizeOffset: Int
+public var payloadSizeOffset: Int 
 ```
 
 ### `hasPayloadSizeOffset`
@@ -51,7 +51,7 @@ var payloadSizeOffset: Int
 Whether or not this enum has a payload size offset.
 
 ``` swift
-var hasPayloadSizeOffset: Bool
+public var hasPayloadSizeOffset: Bool 
 ```
 
 ### `numEmptyCases`
@@ -60,7 +60,7 @@ The number of enum cases that have no payload.
 Ex. case blue
 
 ``` swift
-var numEmptyCases: Int
+public var numEmptyCases: Int 
 ```
 
 ### `numCases`
@@ -68,7 +68,7 @@ var numEmptyCases: Int
 The total number of cases this enum has.
 
 ``` swift
-var numCases: Int
+public var numCases: Int 
 ```
 
 ### `foreignMetadataInitialization`
@@ -77,7 +77,7 @@ The foreign metadata initialization info for this enum metadata, if it
 has any.
 
 ``` swift
-var foreignMetadataInitialization: ForeignMetadataInitialization?
+public var foreignMetadataInitialization: ForeignMetadataInitialization? 
 ```
 
 ### `singletonMetadataInitialization`
@@ -86,5 +86,5 @@ The singleton metadata initialization info for this enum metadata, if it
 has any.
 
 ``` swift
-var singletonMetadataInitialization: SingletonMetadataInitialization?
+public var singletonMetadataInitialization: SingletonMetadataInitialization? 
 ```

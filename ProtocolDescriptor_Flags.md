@@ -3,7 +3,7 @@
 The flags that describe a protocol descriptor.
 
 ``` swift
-public struct Flags
+public struct Flags 
 ```
 
 ## Properties
@@ -13,7 +13,7 @@ public struct Flags
 Flags as represented in bits.
 
 ``` swift
-let bits: UInt16
+public let bits: UInt16
 ```
 
 ### `hasClassConstraint`
@@ -22,7 +22,7 @@ Whether this protocol descriptor has a class constraint.
 E.g. AnyObject constraint.
 
 ``` swift
-var hasClassConstraint: Bool
+public var hasClassConstraint: Bool 
 ```
 
 ### `isResilient`
@@ -30,7 +30,7 @@ var hasClassConstraint: Bool
 Whether this protocol is built for resilience.
 
 ``` swift
-var isResilient: Bool
+public var isResilient: Bool 
 ```
 
 ### `specialProtocol`
@@ -38,5 +38,5 @@ var isResilient: Bool
 The special protocol kind this protocol is, if it is one.
 
 ``` swift
-var specialProtocol: SpecialProtocol
+public var specialProtocol: SpecialProtocol 
 ```

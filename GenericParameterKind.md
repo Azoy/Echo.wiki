@@ -3,7 +3,7 @@
 A discriminator to determine what type of parameter a generic parameter is.
 
 ``` swift
-public enum GenericParameterKind
+public enum GenericParameterKind: UInt8 
 ```
 
 ## Inheritance
@@ -15,5 +15,5 @@ public enum GenericParameterKind
 ### `type`
 
 ``` swift
-case type
+case type = 0x0
 ```

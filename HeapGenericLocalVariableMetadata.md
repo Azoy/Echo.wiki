@@ -4,7 +4,7 @@ The metadata structure that represents generic boxes that are instantiated
 at runtime.
 
 ``` swift
-public struct HeapGenericLocalVariableMetadata: Metadata, LayoutWrapper
+public struct HeapGenericLocalVariableMetadata: Metadata, LayoutWrapper 
 ```
 
 ABI Stability: Unstable across all platforms
@@ -17,7 +17,7 @@ ABI Stability: Unstable across all platforms
 
 ## Inheritance
 
-`LayoutWrapper`, [`Metadata`](./Metadata)
+[`Metadata`](./Metadata), [`LayoutWrapper`](./LayoutWrapper)
 
 ## Properties
 
@@ -26,7 +26,7 @@ ABI Stability: Unstable across all platforms
 Backing heap generic local variable metadata pointer.
 
 ``` swift
-let ptr: UnsafeRawPointer
+public let ptr: UnsafeRawPointer
 ```
 
 ### `offset`
@@ -34,7 +34,7 @@ let ptr: UnsafeRawPointer
 The offset from the box pointer to the value.
 
 ``` swift
-var offset: Int
+public var offset: Int 
 ```
 
 ### `boxedType`
@@ -42,7 +42,7 @@ var offset: Int
 The boxed type.
 
 ``` swift
-var boxedType: Any.Type
+public var boxedType: Any.Type 
 ```
 
 ### `boxedMetadata`
@@ -50,5 +50,5 @@ var boxedType: Any.Type
 The metadata for the boxed type.
 
 ``` swift
-var boxedMetadata: Metadata
+public var boxedMetadata: Metadata 
 ```

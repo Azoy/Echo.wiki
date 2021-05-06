@@ -4,7 +4,7 @@ The main entry point to grab a `class`'s metadata from some metatype that
 represents a `class`.
 
 ``` swift
-public func reflectClass(_ type: Any.Type) -> ClassMetadata?
+public func reflectClass(_ type: Any.Type) -> ClassMetadata? 
 ```
 
 ## Parameters
@@ -20,7 +20,7 @@ public func reflectClass(_ type: Any.Type) -> ClassMetadata?
 The main entry point to grab a `class`'s metadata from some instance.
 
 ``` swift
-public func reflectClass(_ instance: Any) -> ClassMetadata?
+public func reflectClass(_ instance: Any) -> ClassMetadata? 
 ```
 
 ## Parameters

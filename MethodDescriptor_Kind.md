@@ -3,7 +3,7 @@
 A discriminator to indicate what kind of method a method descriptor is.
 
 ``` swift
-public enum Kind
+public enum Kind: UInt8 
 ```
 
 ## Inheritance

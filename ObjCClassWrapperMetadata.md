@@ -4,7 +4,7 @@ The metadata structure that represents an Objective-C class that wasn't
 Swift compiled.
 
 ``` swift
-public struct ObjCClassWrapperMetadata: Metadata, LayoutWrapper
+public struct ObjCClassWrapperMetadata: Metadata, LayoutWrapper 
 ```
 
 ABI Stability: Stable since the following
@@ -17,7 +17,7 @@ ABI Stability: Stable since the following
 
 ## Inheritance
 
-`LayoutWrapper`, [`Metadata`](./Metadata)
+[`Metadata`](./Metadata), [`LayoutWrapper`](./LayoutWrapper)
 
 ## Properties
 
@@ -26,7 +26,7 @@ ABI Stability: Stable since the following
 Backing Objective-C class wrapper metadata pointer.
 
 ``` swift
-let ptr: UnsafeRawPointer
+public let ptr: UnsafeRawPointer
 ```
 
 ### `classType`
@@ -34,7 +34,7 @@ let ptr: UnsafeRawPointer
 The class type that this wrapper houses.
 
 ``` swift
-var classType: Any.Type
+public var classType: Any.Type 
 ```
 
 ### `classMetadata`
@@ -42,7 +42,7 @@ var classType: Any.Type
 The class metadata.
 
 ``` swift
-var classMetadata: ClassMetadata
+public var classMetadata: ClassMetadata 
 ```
 
 ### `conformances`
@@ -50,7 +50,7 @@ var classMetadata: ClassMetadata
 The list of conformances defined for this type metadata.
 
 ``` swift
-var conformances: [ConformanceDescriptor]
+public var conformances: [ConformanceDescriptor] 
 ```
 
 NOTE: This list is populated once before the program starts with all of

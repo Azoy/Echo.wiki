@@ -4,7 +4,7 @@ The metadata structure that represents a metatype wrapping an existential
 type.
 
 ``` swift
-public struct ExistentialMetatypeMetadata: Metadata, LayoutWrapper
+public struct ExistentialMetatypeMetadata: Metadata, LayoutWrapper 
 ```
 
 ABI Stability: Unstable across all platforms
@@ -17,7 +17,7 @@ ABI Stability: Unstable across all platforms
 
 ## Inheritance
 
-`LayoutWrapper`, [`Metadata`](./Metadata)
+[`Metadata`](./Metadata), [`LayoutWrapper`](./LayoutWrapper)
 
 ## Properties
 
@@ -26,7 +26,7 @@ ABI Stability: Unstable across all platforms
 Backing existential metatype metadata pointer.
 
 ``` swift
-let ptr: UnsafeRawPointer
+public let ptr: UnsafeRawPointer
 ```
 
 ### `instanceType`
@@ -34,7 +34,7 @@ let ptr: UnsafeRawPointer
 The existential instance type that this metatype wraps.
 
 ``` swift
-var instanceType: Any.Type
+public var instanceType: Any.Type 
 ```
 
 ### `instanceMetadata`
@@ -42,7 +42,7 @@ var instanceType: Any.Type
 The metadata for the existential instance type that this metatype wraps.
 
 ``` swift
-var instanceMetadata: ExistentialMetadata
+public var instanceMetadata: ExistentialMetadata 
 ```
 
 ### `flags`
@@ -50,5 +50,5 @@ var instanceMetadata: ExistentialMetadata
 The flags specific to existential metadata.
 
 ``` swift
-var flags: ExistentialMetadata.Flags
+public var flags: ExistentialMetadata.Flags 
 ```

@@ -3,7 +3,7 @@
 The flags which describe a context descriptor.
 
 ``` swift
-public struct ContextDescriptorFlags
+public struct ContextDescriptorFlags 
 ```
 
 ## Properties
@@ -13,7 +13,7 @@ public struct ContextDescriptorFlags
 Flags as represented in bits.
 
 ``` swift
-let bits: UInt32
+public let bits: UInt32
 ```
 
 ### `kind`
@@ -21,7 +21,7 @@ let bits: UInt32
 The kind of context this descriptor is.
 
 ``` swift
-var kind: ContextDescriptorKind
+public var kind: ContextDescriptorKind 
 ```
 
 ### `isUnique`
@@ -29,7 +29,7 @@ var kind: ContextDescriptorKind
 Whether this context is "unique".
 
 ``` swift
-var isUnique: Bool
+public var isUnique: Bool 
 ```
 
 ### `isGeneric`
@@ -37,7 +37,7 @@ var isUnique: Bool
 Whether or not this context is generic and has a generic context.
 
 ``` swift
-var isGeneric: Bool
+public var isGeneric: Bool 
 ```
 
 ### `version`
@@ -45,5 +45,5 @@ var isGeneric: Bool
 The version number for this context descriptor.
 
 ``` swift
-var version: UInt8
+public var version: UInt8 
 ```

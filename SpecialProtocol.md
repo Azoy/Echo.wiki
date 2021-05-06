@@ -3,7 +3,7 @@
 A discriminator to determine the special protocolness of an existential.
 
 ``` swift
-public enum SpecialProtocol
+public enum SpecialProtocol: UInt8 
 ```
 
 ## Inheritance
@@ -17,7 +17,7 @@ public enum SpecialProtocol
 Every other protocol (not special at all, sorry.)
 
 ``` swift
-case none
+case none = 0
 ```
 
 ### `error`
@@ -25,5 +25,5 @@ case none
 Swift.Error
 
 ``` swift
-case error
+case error = 1
 ```

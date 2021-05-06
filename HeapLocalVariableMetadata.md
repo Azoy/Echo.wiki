@@ -4,7 +4,7 @@ The metadata structure that represents local variables that are heap
 allocated.
 
 ``` swift
-public struct HeapLocalVariableMetadata: Metadata, LayoutWrapper
+public struct HeapLocalVariableMetadata: Metadata, LayoutWrapper 
 ```
 
 ABI Stability: Unstable across all platforms
@@ -17,7 +17,7 @@ ABI Stability: Unstable across all platforms
 
 ## Inheritance
 
-`LayoutWrapper`, [`Metadata`](./Metadata)
+[`Metadata`](./Metadata), [`LayoutWrapper`](./LayoutWrapper)
 
 ## Properties
 
@@ -26,17 +26,17 @@ ABI Stability: Unstable across all platforms
 Backing heap local variable metadata pointer.
 
 ``` swift
-let ptr: UnsafeRawPointer
+public let ptr: UnsafeRawPointer
 ```
 
 ### `offsetToFirstCapture`
 
 ``` swift
-var offsetToFirstCapture: Int
+public var offsetToFirstCapture: Int 
 ```
 
 ### `captureDescription`
 
 ``` swift
-var captureDescription: UnsafePointer<CChar>
+public var captureDescription: UnsafePointer<CChar> 
 ```

@@ -5,7 +5,7 @@ metadata in some state, either blocking until the runtime can produce said
 metadata, or non-blocking returning an abstract metadata record.
 
 ``` swift
-public struct MetadataRequest
+public struct MetadataRequest 
 ```
 
 ## Initializers
@@ -15,7 +15,7 @@ public struct MetadataRequest
 Initializes a metadata request with a given state and blocking info.
 
 ``` swift
-public init(state: MetadataState, isNonBlocking: Bool = false)
+public init(state: MetadataState, isNonBlocking: Bool = false) 
 ```
 
 #### Parameters
@@ -30,7 +30,7 @@ public init(state: MetadataState, isNonBlocking: Bool = false)
 A request as represented in bits.
 
 ``` swift
-var bits: Int
+public var bits: Int
 ```
 
 ### `complete`
@@ -39,7 +39,7 @@ The go to metadata request kind which asks for complete metadata blocking
 until it returns.
 
 ``` swift
-var complete: MetadataRequest
+public static var complete: MetadataRequest 
 ```
 
 ### `state`
@@ -47,7 +47,7 @@ var complete: MetadataRequest
 The metadata state that is being requested with this request.
 
 ``` swift
-var state: MetadataState
+public var state: MetadataState 
 ```
 
 ### `isNonBlocking`
@@ -55,5 +55,5 @@ var state: MetadataState
 Whether this request doesn't block or not.
 
 ``` swift
-var isNonBlocking: Bool
+public var isNonBlocking: Bool 
 ```

@@ -4,7 +4,7 @@ The main entry point to grab a `struct`'s metadata from some metatype that
 represents a `struct`.
 
 ``` swift
-public func reflectStruct(_ type: Any.Type) -> StructMetadata?
+public func reflectStruct(_ type: Any.Type) -> StructMetadata? 
 ```
 
 ## Parameters
@@ -20,7 +20,7 @@ public func reflectStruct(_ type: Any.Type) -> StructMetadata?
 The main entry point to grab a `struct`'s metadata from some instance.
 
 ``` swift
-public func reflectStruct(_ instance: Any) -> StructMetadata?
+public func reflectStruct(_ instance: Any) -> StructMetadata? 
 ```
 
 ## Parameters

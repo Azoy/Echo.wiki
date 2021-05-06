@@ -6,7 +6,7 @@ flags like if the conformance is retroactive, has conditional requirements,
 etc.
 
 ``` swift
-public struct ConformanceDescriptor: LayoutWrapper
+public struct ConformanceDescriptor: LayoutWrapper 
 ```
 
 ABI Stability: Stable since the following
@@ -19,7 +19,7 @@ ABI Stability: Stable since the following
 
 ## Inheritance
 
-`LayoutWrapper`
+[`LayoutWrapper`](./LayoutWrapper)
 
 ## Properties
 
@@ -28,7 +28,7 @@ ABI Stability: Stable since the following
 The specific flags that describe this conformance descriptor.
 
 ``` swift
-var flags: Flags
+public var flags: Flags 
 ```
 
 ### `` `protocol` ``
@@ -36,7 +36,7 @@ var flags: Flags
 The protocol that this type conforms to.
 
 ``` swift
-var `protocol`: ProtocolDescriptor
+public var `protocol`: ProtocolDescriptor 
 ```
 
 ### `contextDescriptor`
@@ -44,7 +44,7 @@ var `protocol`: ProtocolDescriptor
 The context descriptor of the type being conformed.
 
 ``` swift
-var contextDescriptor: TypeContextDescriptor?
+public var contextDescriptor: TypeContextDescriptor? 
 ```
 
 ### `objcClass`
@@ -54,7 +54,7 @@ var contextDescriptor: TypeContextDescriptor?
 <dd>
 
 ``` swift
-var objcClass: ObjCClassWrapperMetadata?
+public var objcClass: ObjCClassWrapperMetadata? 
 ```
 
 </dd>
@@ -68,5 +68,5 @@ does not have a generic witness table (flags.hasGenericWitnessTable), this
 witness table pattern is actually the real witness table.
 
 ``` swift
-var witnessTablePattern: WitnessTable
+public var witnessTablePattern: WitnessTable 
 ```

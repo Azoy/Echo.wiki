@@ -3,7 +3,7 @@
 A module descriptor that describes some Swift module.
 
 ``` swift
-public struct ModuleDescriptor: ContextDescriptor, LayoutWrapper
+public struct ModuleDescriptor: ContextDescriptor, LayoutWrapper 
 ```
 
 ABI Stability: Stable since the following
@@ -16,7 +16,7 @@ ABI Stability: Stable since the following
 
 ## Inheritance
 
-[`ContextDescriptor`](./ContextDescriptor), `LayoutWrapper`
+[`ContextDescriptor`](./ContextDescriptor), [`LayoutWrapper`](./LayoutWrapper)
 
 ## Properties
 
@@ -25,7 +25,7 @@ ABI Stability: Stable since the following
 Backing context descriptor pointer.
 
 ``` swift
-let ptr: UnsafeRawPointer
+public let ptr: UnsafeRawPointer
 ```
 
 ### `name`
@@ -33,5 +33,5 @@ let ptr: UnsafeRawPointer
 The name of the compiled Swift module.
 
 ``` swift
-var name: String
+public var name: String 
 ```

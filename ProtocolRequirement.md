@@ -3,7 +3,7 @@
 A protocol requirement that is defined in some protocol.
 
 ``` swift
-public struct ProtocolRequirement: LayoutWrapper
+public struct ProtocolRequirement: LayoutWrapper 
 ```
 
 ABI Stability: Stable since the following
@@ -16,7 +16,7 @@ ABI Stability: Stable since the following
 
 ## Inheritance
 
-`LayoutWrapper`
+[`LayoutWrapper`](./LayoutWrapper)
 
 ## Properties
 
@@ -25,5 +25,5 @@ ABI Stability: Stable since the following
 The flags that describe this protocol requirement.
 
 ``` swift
-var flags: Flags
+public var flags: Flags 
 ```

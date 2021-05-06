@@ -3,7 +3,7 @@
 The list of all protocols this program has loaded.
 
 ``` swift
-var protocols: [ProtocolDescriptor]
+public var protocols: [ProtocolDescriptor] 
 ```
 
 NOTE: This list is populated once before the program starts with all of

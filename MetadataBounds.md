@@ -3,7 +3,7 @@
 Bounds for metadata objects.
 
 ``` swift
-public struct MetadataBounds
+public struct MetadataBounds 
 ```
 
 ## Properties
@@ -13,7 +13,7 @@ public struct MetadataBounds
 The negative size of the metadata in words.
 
 ``` swift
-var negativeSize: Int
+public var negativeSize: Int 
 ```
 
 ### `positiveSize`
@@ -21,5 +21,5 @@ var negativeSize: Int
 The positive size of the metadata in words.
 
 ``` swift
-var positiveSize: Int
+public var positiveSize: Int 
 ```

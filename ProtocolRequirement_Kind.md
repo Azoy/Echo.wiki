@@ -3,7 +3,7 @@
 A discriminator to determine what kind of protocol requirement this is.
 
 ``` swift
-public enum Kind
+public enum Kind: UInt8 
 ```
 
 ## Inheritance

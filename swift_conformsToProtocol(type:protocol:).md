@@ -3,7 +3,10 @@
 Checks whether the type conforms to the given protocol.
 
 ``` swift
-public func swift_conformsToProtocol(type: Any.Type, protocol: ProtocolDescriptor) -> WitnessTable?
+public func swift_conformsToProtocol(
+  type: Any.Type,
+  protocol: ProtocolDescriptor
+) -> WitnessTable? 
 ```
 
 ## Parameters

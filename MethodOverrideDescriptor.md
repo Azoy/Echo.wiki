@@ -4,12 +4,12 @@ A method override descriptor describes the method being overriden from what
 class.
 
 ``` swift
-public struct MethodOverrideDescriptor: LayoutWrapper
+public struct MethodOverrideDescriptor: LayoutWrapper 
 ```
 
 ## Inheritance
 
-`LayoutWrapper`
+[`LayoutWrapper`](./LayoutWrapper)
 
 ## Properties
 
@@ -18,7 +18,7 @@ public struct MethodOverrideDescriptor: LayoutWrapper
 The class containing the base method.
 
 ``` swift
-var `class`: ContextDescriptor
+public var `class`: ContextDescriptor 
 ```
 
 ### `method`
@@ -26,5 +26,5 @@ var `class`: ContextDescriptor
 The base method descriptor.
 
 ``` swift
-var method: MethodDescriptor
+public var method: MethodDescriptor 
 ```

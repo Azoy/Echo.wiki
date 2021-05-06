@@ -3,7 +3,7 @@
 Given an `Any` value, return the container that represents the value.
 
 ``` swift
-public func container(for instance: Any) -> AnyExistentialContainer
+public func container(for instance: Any) -> AnyExistentialContainer 
 ```
 
 ## Parameters

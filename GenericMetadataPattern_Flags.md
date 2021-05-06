@@ -3,7 +3,7 @@
 Flags that describe this generic metadata pattern.
 
 ``` swift
-public struct Flags
+public struct Flags 
 ```
 
 ## Properties
@@ -13,7 +13,7 @@ public struct Flags
 Flags as represented in bits.
 
 ``` swift
-let bits: UInt32
+public let bits: UInt32
 ```
 
 ### `hasExtraDataPattern`
@@ -21,7 +21,7 @@ let bits: UInt32
 Whether or not this metadata pattern has an extra pattern.
 
 ``` swift
-var hasExtraDataPattern: Bool
+public var hasExtraDataPattern: Bool 
 ```
 
 ### `hasTrailingFlags`
@@ -29,7 +29,7 @@ var hasExtraDataPattern: Bool
 Whether or not the metadata of this pattern have trailing flags.
 
 ``` swift
-var hasTrailingFlags: Bool
+public var hasTrailingFlags: Bool 
 ```
 
 ### `valueMetadataKind`
@@ -37,7 +37,7 @@ var hasTrailingFlags: Bool
 The kind of metadata this value metadata pattern is.
 
 ``` swift
-var valueMetadataKind: MetadataKind
+public var valueMetadataKind: MetadataKind 
 ```
 
 ### `classHasImmediateMembersPattern`
@@ -45,5 +45,5 @@ var valueMetadataKind: MetadataKind
 Whether or not this class pattern has an immediate member pattern.
 
 ``` swift
-var classHasImmediateMembersPattern: Bool
+public var classHasImmediateMembersPattern: Bool 
 ```

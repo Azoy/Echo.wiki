@@ -3,7 +3,7 @@
 The flags that describe a conformance to a protocol for a type.
 
 ``` swift
-public struct Flags
+public struct Flags 
 ```
 
 ## Properties
@@ -13,7 +13,7 @@ public struct Flags
 Flags as represented in bits.
 
 ``` swift
-let bits: UInt32
+public let bits: UInt32
 ```
 
 ### `hasGenericWitnessTable`
@@ -25,7 +25,7 @@ when the conformance is about a non generic type. Please make sure to
 consult this flag beforehand though to make sure.
 
 ``` swift
-var hasGenericWitnessTable: Bool
+public var hasGenericWitnessTable: Bool 
 ```
 
 ### `hasResilientWitnesses`
@@ -33,7 +33,7 @@ var hasGenericWitnessTable: Bool
 Whether or not this conformance has resilient witnesses.
 
 ``` swift
-var hasResilientWitnesses: Bool
+public var hasResilientWitnesses: Bool 
 ```
 
 ### `isRetroactive`
@@ -44,7 +44,7 @@ module the protocol was defined in and not the module the type conforming
 was defined in.
 
 ``` swift
-var isRetroactive: Bool
+public var isRetroactive: Bool 
 ```
 
 ### `isSynthesizedNonUnique`
@@ -53,7 +53,7 @@ Whether or not this conformance was synthesized non-uniquely. This
 happens when an imported C structure or such defines a Swift conformance.
 
 ``` swift
-var isSynthesizedNonUnique: Bool
+public var isSynthesizedNonUnique: Bool 
 ```
 
 ### `numConditionalRequirements`
@@ -65,7 +65,7 @@ Another example is a type conforming to some protocol if it has some
 same type requirement.
 
 ``` swift
-var numConditionalRequirements: Int
+public var numConditionalRequirements: Int 
 ```
 
 ### `typeReferenceKind`
@@ -74,5 +74,5 @@ The type reference kind to the type that is conforming to some protocol
 in this conformance.
 
 ``` swift
-var typeReferenceKind: TypeReferenceKind
+public var typeReferenceKind: TypeReferenceKind 
 ```

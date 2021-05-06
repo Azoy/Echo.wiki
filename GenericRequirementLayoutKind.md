@@ -3,7 +3,7 @@
 A discriminator to determine what layout a layout requirement has.
 
 ``` swift
-public enum GenericRequirementLayoutKind
+public enum GenericRequirementLayoutKind: UInt32 
 ```
 
 ## Inheritance
@@ -15,5 +15,5 @@ public enum GenericRequirementLayoutKind
 ### `` `class` ``
 
 ``` swift
-case `class`
+case `class` = 0
 ```

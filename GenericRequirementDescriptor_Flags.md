@@ -3,7 +3,7 @@
 The flags that describe a generic requirement.
 
 ``` swift
-public struct Flags
+public struct Flags 
 ```
 
 ## Properties
@@ -13,7 +13,7 @@ public struct Flags
 Flags as represented in bits.
 
 ``` swift
-let bits: UInt32
+public let bits: UInt32
 ```
 
 ### `kind`
@@ -21,7 +21,7 @@ let bits: UInt32
 The kind of generic requirement this is.
 
 ``` swift
-var kind: GenericRequirementKind
+public var kind: GenericRequirementKind 
 ```
 
 ### `hasExtraArgument`
@@ -29,7 +29,7 @@ var kind: GenericRequirementKind
 Whether this generic requirement has an "extra" argument.
 
 ``` swift
-var hasExtraArgument: Bool
+public var hasExtraArgument: Bool 
 ```
 
 ### `hasKeyArgument`
@@ -37,5 +37,5 @@ var hasExtraArgument: Bool
 Whether this generic requirement has a "key" argument.
 
 ``` swift
-var hasKeyArgument: Bool
+public var hasKeyArgument: Bool 
 ```

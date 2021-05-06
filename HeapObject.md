@@ -4,7 +4,7 @@ Some object whose value is being stored on the heap and is being reference
 counted by the Swift runtime.
 
 ``` swift
-public struct HeapObject
+public struct HeapObject 
 ```
 
 ABI Stability: Stable since the following
@@ -22,7 +22,7 @@ ABI Stability: Stable since the following
 The type being stored in this heap object.
 
 ``` swift
-let type: Any.Type
+public let type: Any.Type
 ```
 
 ### `metadata`
@@ -30,5 +30,5 @@ let type: Any.Type
 The metadata for the type being stored in this heap object.
 
 ``` swift
-var metadata: Metadata
+public var metadata: Metadata 
 ```

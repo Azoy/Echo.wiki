@@ -3,7 +3,7 @@
 A special descriptor that describes a type's fields.
 
 ``` swift
-public struct FieldDescriptor: LayoutWrapper
+public struct FieldDescriptor: LayoutWrapper 
 ```
 
 ABI Stability: Stable since the following
@@ -16,7 +16,7 @@ ABI Stability: Stable since the following
 
 ## Inheritance
 
-`LayoutWrapper`
+[`LayoutWrapper`](./LayoutWrapper)
 
 ## Properties
 
@@ -25,7 +25,7 @@ ABI Stability: Stable since the following
 Whether or not this field descriptor has a mangled name.
 
 ``` swift
-var hasMangledTypeName: Bool
+public var hasMangledTypeName: Bool 
 ```
 
 ### `mangledTypeName`
@@ -33,7 +33,7 @@ var hasMangledTypeName: Bool
 The mangled name for this field descriptor.
 
 ``` swift
-var mangledTypeName: UnsafeRawPointer
+public var mangledTypeName: UnsafeRawPointer 
 ```
 
 ### `superclass`
@@ -41,7 +41,7 @@ var mangledTypeName: UnsafeRawPointer
 The superclass mangled name for a class.
 
 ``` swift
-var superclass: UnsafeRawPointer
+public var superclass: UnsafeRawPointer 
 ```
 
 ### `kind`
@@ -49,7 +49,7 @@ var superclass: UnsafeRawPointer
 The kind of field descriptor this is.
 
 ``` swift
-var kind: Kind
+public var kind: Kind 
 ```
 
 ### `recordSize`
@@ -57,7 +57,7 @@ var kind: Kind
 The size in bytes of each field record.
 
 ``` swift
-var recordSize: Int
+public var recordSize: Int 
 ```
 
 ### `numFields`
@@ -65,7 +65,7 @@ var recordSize: Int
 The number of fields (properties) that this type declares.
 
 ``` swift
-var numFields: Int
+public var numFields: Int 
 ```
 
 ### `records`
@@ -73,5 +73,5 @@ var numFields: Int
 An array of this type's field records.
 
 ``` swift
-var records: [FieldRecord]
+public var records: [FieldRecord] 
 ```

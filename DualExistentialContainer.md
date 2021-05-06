@@ -6,7 +6,7 @@ tables needed that the existential (protocol) is. Dual supports an
 existential that is composed of two protocols. E.g. X & Y
 
 ``` swift
-public struct DualExistentialContainer
+public struct DualExistentialContainer 
 ```
 
 ABI Stability: Stable since the following
@@ -24,7 +24,7 @@ ABI Stability: Stable since the following
 The base any existential, also known as Any.
 
 ``` swift
-var base: AnyExistentialContainer
+public var base: AnyExistentialContainer
 ```
 
 ### `witnessTables`
@@ -32,5 +32,5 @@ var base: AnyExistentialContainer
 A pointer to witness tables.
 
 ``` swift
-var witnessTables: (WitnessTable, WitnessTable)
+public var witnessTables: (WitnessTable, WitnessTable)
 ```

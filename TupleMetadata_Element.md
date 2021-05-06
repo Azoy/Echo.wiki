@@ -3,12 +3,12 @@
 The structure that represents a tuple element in some tuple metadata.
 
 ``` swift
-public struct Element: LayoutWrapper
+public struct Element: LayoutWrapper 
 ```
 
 ## Inheritance
 
-`LayoutWrapper`
+[`LayoutWrapper`](./LayoutWrapper)
 
 ## Properties
 
@@ -17,7 +17,7 @@ public struct Element: LayoutWrapper
 The type for this tuple element.
 
 ``` swift
-var type: Any.Type
+public var type: Any.Type 
 ```
 
 ### `metadata`
@@ -25,7 +25,7 @@ var type: Any.Type
 The metadata for the type for this tuple element.
 
 ``` swift
-var metadata: Metadata
+public var metadata: Metadata 
 ```
 
 ### `offset`
@@ -33,5 +33,5 @@ var metadata: Metadata
 The offset in bytes to this element from a tuple pointer.
 
 ``` swift
-var offset: Int
+public var offset: Int 
 ```

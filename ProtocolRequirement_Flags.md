@@ -3,7 +3,7 @@
 The flags that describe a protocol requirement.
 
 ``` swift
-public struct Flags
+public struct Flags 
 ```
 
 ## Properties
@@ -13,7 +13,7 @@ public struct Flags
 Flags as represented in bits.
 
 ``` swift
-let bits: UInt32
+public let bits: UInt32
 ```
 
 ### `kind`
@@ -21,7 +21,7 @@ let bits: UInt32
 The kind of protocol requirement this is.
 
 ``` swift
-var kind: Kind
+public var kind: Kind 
 ```
 
 ### `isInstance`
@@ -29,5 +29,5 @@ var kind: Kind
 Whether this protocol requirement is some instance requirement.
 
 ``` swift
-var isInstance: Bool
+public var isInstance: Bool 
 ```

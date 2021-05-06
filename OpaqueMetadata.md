@@ -5,7 +5,7 @@ type might include a private structure, or perhaps some metadata for the
 various Builtin types in Swift.
 
 ``` swift
-public struct OpaqueMetadata: Metadata
+public struct OpaqueMetadata: Metadata 
 ```
 
 ABI Stability: Stable since the following
@@ -27,5 +27,5 @@ ABI Stability: Stable since the following
 Backing opaque metadata pointer.
 
 ``` swift
-let ptr: UnsafeRawPointer
+public let ptr: UnsafeRawPointer
 ```

@@ -3,7 +3,7 @@
 The metadata structure that represents a `struct` type in Swift.
 
 ``` swift
-public struct StructMetadata: TypeMetadata, LayoutWrapper
+public struct StructMetadata: TypeMetadata, LayoutWrapper 
 ```
 
 ABI Stability: Stable since the following
@@ -16,7 +16,7 @@ ABI Stability: Stable since the following
 
 ## Inheritance
 
-`LayoutWrapper`, [`TypeMetadata`](./TypeMetadata)
+[`TypeMetadata`](./TypeMetadata), [`LayoutWrapper`](./LayoutWrapper)
 
 ## Properties
 
@@ -25,7 +25,7 @@ ABI Stability: Stable since the following
 Backing struct metadata pointer.
 
 ``` swift
-let ptr: UnsafeRawPointer
+public let ptr: UnsafeRawPointer
 ```
 
 ### `descriptor`
@@ -33,7 +33,7 @@ let ptr: UnsafeRawPointer
 The struct context descriptor that describes this struct.
 
 ``` swift
-var descriptor: StructDescriptor
+public var descriptor: StructDescriptor 
 ```
 
 ### `fieldOffsets`
@@ -41,5 +41,5 @@ var descriptor: StructDescriptor
 An array of field offsets for this struct's stored representation.
 
 ``` swift
-var fieldOffsets: [Int]
+public var fieldOffsets: [Int] 
 ```

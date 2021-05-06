@@ -4,7 +4,7 @@ An any existential container holds the necessary information for any value
 with type Any. I.e. the type erased type.
 
 ``` swift
-public struct AnyExistentialContainer
+public struct AnyExistentialContainer 
 ```
 
 ABI Stability: Stable since the following
@@ -22,7 +22,7 @@ ABI Stability: Stable since the following
 Initializes an existential container.
 
 ``` swift
-public init(type: Any.Type)
+public init(type: Any.Type) 
 ```
 
 #### Parameters
@@ -34,7 +34,7 @@ public init(type: Any.Type)
 Initializes an existential container.
 
 ``` swift
-public init(metadata: Metadata)
+public init(metadata: Metadata) 
 ```
 
 #### Parameters
@@ -51,7 +51,7 @@ could be stored indirectly through some pointer hoops. It's best to
 access the value through `projectValue`.
 
 ``` swift
-var data: (Int, Int, Int) = (0, 0, 0)
+public var data: (Int, Int, Int) = (0, 0, 0)
 ```
 
 ### `type`
@@ -59,7 +59,7 @@ var data: (Int, Int, Int) = (0, 0, 0)
 The type being stored.
 
 ``` swift
-var type: Any.Type
+public var type: Any.Type
 ```
 
 ### `metadata`
@@ -67,7 +67,7 @@ var type: Any.Type
 The metadata for the type being stored.
 
 ``` swift
-var metadata: Metadata
+public var metadata: Metadata 
 ```
 
 ## Methods
@@ -77,7 +77,7 @@ var metadata: Metadata
 Accesses the value of `type` being stored in this container.
 
 ``` swift
-public mutating func projectValue() -> UnsafeRawPointer
+public mutating func projectValue() -> UnsafeRawPointer 
 ```
 
 #### Returns

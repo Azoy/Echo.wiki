@@ -1,5 +1,5 @@
 # KnownMetadata
 
 ``` swift
-public enum KnownMetadata
+public enum KnownMetadata 
 ```

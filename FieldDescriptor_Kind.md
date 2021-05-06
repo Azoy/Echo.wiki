@@ -4,7 +4,7 @@ A discriminator to determine what type of context this field descriptor
 is describing.
 
 ``` swift
-public enum Kind
+public enum Kind: UInt16 
 ```
 
 ## Inheritance
@@ -16,47 +16,47 @@ public enum Kind
 ### `` `struct` ``
 
 ``` swift
-case `struct`
+case `struct` = 0
 ```
 
 ### `` `class` ``
 
 ``` swift
-case `class`
+case `class` = 1
 ```
 
 ### `` `enum` ``
 
 ``` swift
-case `enum`
+case `enum` = 2
 ```
 
 ### `multiPayloadEnum`
 
 ``` swift
-case multiPayloadEnum
+case multiPayloadEnum = 3
 ```
 
 ### `` `protocol` ``
 
 ``` swift
-case `protocol`
+case `protocol` = 4
 ```
 
 ### `classProtocol`
 
 ``` swift
-case classProtocol
+case classProtocol = 5
 ```
 
 ### `objcProtocol`
 
 ``` swift
-case objcProtocol
+case objcProtocol = 6
 ```
 
 ### `objcClass`
 
 ``` swift
-case objcClass
+case objcClass = 7
 ```

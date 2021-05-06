@@ -4,7 +4,7 @@ A generic context describes the generic information about some generic
 context.
 
 ``` swift
-public struct GenericContext: LayoutWrapper
+public struct GenericContext: LayoutWrapper 
 ```
 
 ABI Stability: Stable since the following
@@ -17,7 +17,7 @@ ABI Stability: Stable since the following
 
 ## Inheritance
 
-`LayoutWrapper`
+[`LayoutWrapper`](./LayoutWrapper)
 
 ## Properties
 
@@ -26,7 +26,7 @@ ABI Stability: Stable since the following
 The number of generic parameters this context has.
 
 ``` swift
-var numParams: Int
+public var numParams: Int 
 ```
 
 ### `numRequirements`
@@ -34,7 +34,7 @@ var numParams: Int
 The number of generic requirements this context has.
 
 ``` swift
-var numRequirements: Int
+public var numRequirements: Int 
 ```
 
 ### `numKeyArguments`
@@ -42,7 +42,7 @@ var numRequirements: Int
 The number of "key" generic parameters this context has.
 
 ``` swift
-var numKeyArguments: Int
+public var numKeyArguments: Int 
 ```
 
 ### `numExtraArguments`
@@ -50,7 +50,7 @@ var numKeyArguments: Int
 The number of "extra" generic parameters this context has.
 
 ``` swift
-var numExtraArguments: Int
+public var numExtraArguments: Int 
 ```
 
 ### `parameters`
@@ -58,7 +58,7 @@ var numExtraArguments: Int
 An array of all the generic parameters this context has.
 
 ``` swift
-var parameters: [GenericParameterDescriptor]
+public var parameters: [GenericParameterDescriptor] 
 ```
 
 ### `requirements`
@@ -66,7 +66,7 @@ var parameters: [GenericParameterDescriptor]
 An array of all the generic requirements this context has.
 
 ``` swift
-var requirements: [GenericRequirementDescriptor]
+public var requirements: [GenericRequirementDescriptor] 
 ```
 
 ### `size`
@@ -74,5 +74,5 @@ var requirements: [GenericRequirementDescriptor]
 Number of bytes this generic context is.
 
 ``` swift
-var size: Int
+public var size: Int 
 ```

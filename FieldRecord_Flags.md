@@ -3,7 +3,7 @@
 The flags which describe a field record.
 
 ``` swift
-public struct Flags
+public struct Flags 
 ```
 
 ## Properties
@@ -13,7 +13,7 @@ public struct Flags
 Flags as represented in bits.
 
 ``` swift
-let bits: UInt32
+public let bits: UInt32
 ```
 
 ### `isIndirectCase`
@@ -21,7 +21,7 @@ let bits: UInt32
 Whether this is an enum case that's also `indirect`
 
 ``` swift
-var isIndirectCase: Bool
+public var isIndirectCase: Bool 
 ```
 
 ### `isVar`
@@ -29,5 +29,5 @@ var isIndirectCase: Bool
 Whether this is a stored property that is `var`
 
 ``` swift
-var isVar: Bool
+public var isVar: Bool 
 ```

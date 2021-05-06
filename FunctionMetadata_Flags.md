@@ -3,7 +3,7 @@
 The flags that describe some function metadata.
 
 ``` swift
-public struct Flags
+public struct Flags 
 ```
 
 ## Properties
@@ -13,7 +13,7 @@ public struct Flags
 Flags as represented in bits.
 
 ``` swift
-let bits: Int
+public let bits: Int
 ```
 
 ### `numParams`
@@ -21,7 +21,7 @@ let bits: Int
 The number of parameters in this function.
 
 ``` swift
-var numParams: Int
+public var numParams: Int 
 ```
 
 ### `convention`
@@ -29,7 +29,7 @@ var numParams: Int
 The calling convention for this function.
 
 ``` swift
-var convention: FunctionConvention
+public var convention: FunctionConvention 
 ```
 
 ### `` `throws` ``
@@ -37,7 +37,7 @@ var convention: FunctionConvention
 Whether or not this function throws.
 
 ``` swift
-var `throws`: Bool
+public var `throws`: Bool 
 ```
 
 ### `hasParamFlags`
@@ -46,7 +46,7 @@ Whether or not this function has parameter flags describing the
 parameters.
 
 ``` swift
-var hasParamFlags: Bool
+public var hasParamFlags: Bool 
 ```
 
 ### `isEscaping`
@@ -54,5 +54,5 @@ var hasParamFlags: Bool
 Whether or not this function is @escaping.
 
 ``` swift
-var isEscaping: Bool
+public var isEscaping: Bool 
 ```

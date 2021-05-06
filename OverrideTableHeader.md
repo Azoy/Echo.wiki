@@ -4,12 +4,12 @@ Structure that tells the number of method override entries in a class
 descriptor.
 
 ``` swift
-public struct OverrideTableHeader: LayoutWrapper
+public struct OverrideTableHeader: LayoutWrapper 
 ```
 
 ## Inheritance
 
-`LayoutWrapper`
+[`LayoutWrapper`](./LayoutWrapper)
 
 ## Properties
 
@@ -18,5 +18,5 @@ public struct OverrideTableHeader: LayoutWrapper
 The number of override method entries.
 
 ``` swift
-var numEntries: Int
+public var numEntries: Int 
 ```

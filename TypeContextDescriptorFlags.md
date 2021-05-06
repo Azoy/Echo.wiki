@@ -3,7 +3,7 @@
 The flags which describe a type's context descriptor.
 
 ``` swift
-public struct TypeContextDescriptorFlags
+public struct TypeContextDescriptorFlags 
 ```
 
 ## Properties
@@ -13,7 +13,7 @@ public struct TypeContextDescriptorFlags
 Flags as represetned in bits.
 
 ``` swift
-let bits: UInt64
+public let bits: UInt64
 ```
 
 ### `metadataInitKind`
@@ -21,7 +21,7 @@ let bits: UInt64
 The metadata initialization kind, if any.
 
 ``` swift
-var metadataInitKind: MetadataInitializationKind
+public var metadataInitKind: MetadataInitializationKind 
 ```
 
 ### `hasImportInfo`
@@ -29,7 +29,7 @@ var metadataInitKind: MetadataInitializationKind
 Whether this type context has any import information.
 
 ``` swift
-var hasImportInfo: Bool
+public var hasImportInfo: Bool 
 ```
 
 ### `resilientSuperclassRefKind`
@@ -37,7 +37,7 @@ var hasImportInfo: Bool
 The resilient superclass type reference kind.
 
 ``` swift
-var resilientSuperclassRefKind: TypeReferenceKind
+public var resilientSuperclassRefKind: TypeReferenceKind 
 ```
 
 ### `classAreImmediateMembersNegative`
@@ -45,7 +45,7 @@ var resilientSuperclassRefKind: TypeReferenceKind
 Whether or not this class has any immediate members negative.
 
 ``` swift
-var classAreImmediateMembersNegative: Bool
+public var classAreImmediateMembersNegative: Bool 
 ```
 
 ### `classHasResilientSuperclass`
@@ -53,7 +53,7 @@ var classAreImmediateMembersNegative: Bool
 Whether or not this class has a resilient superclass.
 
 ``` swift
-var classHasResilientSuperclass: Bool
+public var classHasResilientSuperclass: Bool 
 ```
 
 ### `classHasOverrideTable`
@@ -61,7 +61,7 @@ var classHasResilientSuperclass: Bool
 Whether or not this class has an override table.
 
 ``` swift
-var classHasOverrideTable: Bool
+public var classHasOverrideTable: Bool 
 ```
 
 ### `classHasVTable`
@@ -69,5 +69,5 @@ var classHasOverrideTable: Bool
 Whether or not this class has a vtable.
 
 ``` swift
-var classHasVTable: Bool
+public var classHasVTable: Bool 
 ```

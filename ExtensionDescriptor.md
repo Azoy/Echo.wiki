@@ -3,7 +3,7 @@
 An extension descriptor that describes some extension context.
 
 ``` swift
-public struct ExtensionDescriptor: ContextDescriptor, LayoutWrapper
+public struct ExtensionDescriptor: ContextDescriptor, LayoutWrapper 
 ```
 
 ABI Stability: Stable since the following
@@ -16,7 +16,7 @@ ABI Stability: Stable since the following
 
 ## Inheritance
 
-[`ContextDescriptor`](./ContextDescriptor), `LayoutWrapper`
+[`ContextDescriptor`](./ContextDescriptor), [`LayoutWrapper`](./LayoutWrapper)
 
 ## Properties
 
@@ -25,7 +25,7 @@ ABI Stability: Stable since the following
 Backing context descriptor pointer.
 
 ``` swift
-let ptr: UnsafeRawPointer
+public let ptr: UnsafeRawPointer
 ```
 
 ### `extendedContext`
@@ -35,5 +35,5 @@ Ex. If this extension extends Int, this mangled name might be
 Si or some symbolic reference to Int's context descriptor.
 
 ``` swift
-var extendedContext: UnsafeRawPointer
+public var extendedContext: UnsafeRawPointer 
 ```

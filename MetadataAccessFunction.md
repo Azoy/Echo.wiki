@@ -4,7 +4,7 @@ The Metadata Access Function is a special function within every type
 context descriptor that instantiates metadata of that type.
 
 ``` swift
-public struct MetadataAccessFunction
+public struct MetadataAccessFunction 
 ```
 
 To give an example, consider the following:
@@ -40,7 +40,9 @@ print(accessor(.complete, String.self).type) // Bar<String>
 Calls the metadata access function.
 
 ``` swift
-public func callAsFunction(_ request: MetadataRequest) -> Echo.MetadataResponse
+public func callAsFunction(
+    _ request: MetadataRequest
+  ) -> Echo.MetadataResponse 
 ```
 
 #### Parameters
@@ -57,7 +59,10 @@ Calls the metadata access function for a type who has no conformances on
 their generic parameters.
 
 ``` swift
-public func callAsFunction(_ request: MetadataRequest, _ args: Any.Type) -> Echo.MetadataResponse
+public func callAsFunction(
+    _ request: MetadataRequest,
+    _ args: Any.Type...
+  ) -> Echo.MetadataResponse 
 ```
 
 #### Parameters
@@ -75,7 +80,10 @@ Calls the metadata access function for a type who has generic arguments
 that require conformances.
 
 ``` swift
-public func callAsFunction(_ request: MetadataRequest, _ args: (Any.Type, WitnessTable?)) -> Echo.MetadataResponse
+public func callAsFunction(
+    _ request: MetadataRequest,
+    _ args: (Any.Type, WitnessTable?)...
+  ) -> Echo.MetadataResponse 
 ```
 
 Example:

@@ -3,7 +3,7 @@
 An instantiation pattern for metadata.
 
 ``` swift
-public struct GenericMetadataPattern: LayoutWrapper
+public struct GenericMetadataPattern: LayoutWrapper 
 ```
 
 ABI Stability: Stable since the following
@@ -16,7 +16,7 @@ ABI Stability: Stable since the following
 
 ## Inheritance
 
-`LayoutWrapper`
+[`LayoutWrapper`](./LayoutWrapper)
 
 ## Properties
 
@@ -25,5 +25,5 @@ ABI Stability: Stable since the following
 The flags that represent this instantiation pattern.
 
 ``` swift
-var flags: Flags
+public var flags: Flags 
 ```

@@ -3,7 +3,7 @@
 The metadata structure that represents a function type in Swift.
 
 ``` swift
-public struct FunctionMetadata: Metadata, LayoutWrapper
+public struct FunctionMetadata: Metadata, LayoutWrapper 
 ```
 
 ABI Stability: Unstable across all platforms
@@ -16,7 +16,7 @@ ABI Stability: Unstable across all platforms
 
 ## Inheritance
 
-`LayoutWrapper`, [`Metadata`](./Metadata)
+[`Metadata`](./Metadata), [`LayoutWrapper`](./LayoutWrapper)
 
 ## Properties
 
@@ -25,7 +25,7 @@ ABI Stability: Unstable across all platforms
 Backing function metadata pointer.
 
 ``` swift
-let ptr: UnsafeRawPointer
+public let ptr: UnsafeRawPointer
 ```
 
 ### `flags`
@@ -33,7 +33,7 @@ let ptr: UnsafeRawPointer
 The flags specific to function metadata.
 
 ``` swift
-var flags: Flags
+public var flags: Flags 
 ```
 
 ### `resultType`
@@ -41,7 +41,7 @@ var flags: Flags
 The result type for this function.
 
 ``` swift
-var resultType: Any.Type
+public var resultType: Any.Type 
 ```
 
 ### `resultMetadata`
@@ -49,7 +49,7 @@ var resultType: Any.Type
 The result type metadata for this function.
 
 ``` swift
-var resultMetadata: Metadata
+public var resultMetadata: Metadata 
 ```
 
 ### `paramTypes`
@@ -57,7 +57,7 @@ var resultMetadata: Metadata
 An array of parameter types for this function.
 
 ``` swift
-var paramTypes: [Any.Type]
+public var paramTypes: [Any.Type] 
 ```
 
 ### `paramMetadata`
@@ -65,7 +65,7 @@ var paramTypes: [Any.Type]
 An array of parameter type metadata for this function.
 
 ``` swift
-var paramMetadata: [Metadata]
+public var paramMetadata: [Metadata] 
 ```
 
 ### `paramFlags`
@@ -74,5 +74,5 @@ An array of parameter flags that describe each parameter for this
 function, if any.
 
 ``` swift
-var paramFlags: [ParamFlags]
+public var paramFlags: [ParamFlags] 
 ```

@@ -4,7 +4,7 @@ This descriptor describes any generic requirement in either a generic
 context or in a protocol's requirement signature.
 
 ``` swift
-public struct GenericRequirementDescriptor: LayoutWrapper
+public struct GenericRequirementDescriptor: LayoutWrapper 
 ```
 
 ABI Stability: Stable since the following
@@ -17,7 +17,7 @@ ABI Stability: Stable since the following
 
 ## Inheritance
 
-`LayoutWrapper`
+[`LayoutWrapper`](./LayoutWrapper)
 
 ## Properties
 
@@ -26,7 +26,7 @@ ABI Stability: Stable since the following
 The flags that describe this generic requirement.
 
 ``` swift
-var flags: Flags
+public var flags: Flags 
 ```
 
 ### `paramMangledName`
@@ -34,7 +34,7 @@ var flags: Flags
 The mangled name for this requirement's parameter.
 
 ``` swift
-var paramMangledName: UnsafeRawPointer
+public var paramMangledName: UnsafeRawPointer 
 ```
 
 ### `mangledTypeName`
@@ -43,7 +43,7 @@ If this requirement is a sameType or baseClass, this is the mangled name
 for the type that's being constrained.
 
 ``` swift
-var mangledTypeName: UnsafeRawPointer
+public var mangledTypeName: UnsafeRawPointer 
 ```
 
 ### `` `protocol` ``
@@ -52,7 +52,7 @@ If this requirement is a protocol, this is the protocol descriptor to
 said protocol being constrained.
 
 ``` swift
-var `protocol`: ProtocolDescriptor
+public var `protocol`: ProtocolDescriptor 
 ```
 
 ### `layoutKind`
@@ -61,5 +61,5 @@ If this requirement is some layout (currently can only be a class),
 this is the kind of layout that's being constrained.
 
 ``` swift
-var layoutKind: GenericRequirementLayoutKind
+public var layoutKind: GenericRequirementLayoutKind 
 ```

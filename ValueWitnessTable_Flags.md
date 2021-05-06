@@ -3,7 +3,7 @@
 The flags that describe some value witness table.
 
 ``` swift
-public struct Flags
+public struct Flags 
 ```
 
 ## Properties
@@ -13,7 +13,7 @@ public struct Flags
 Flags as represented in bits.
 
 ``` swift
-let bits: UInt32
+public let bits: UInt32
 ```
 
 ### `alignment`
@@ -21,7 +21,7 @@ let bits: UInt32
 The alignment for this type.
 
 ``` swift
-var alignment: Int
+public var alignment: Int 
 ```
 
 ### `isValueInline`
@@ -30,7 +30,7 @@ Whether or not this value can be stored inline in an existential
 container.
 
 ``` swift
-var isValueInline: Bool
+public var isValueInline: Bool 
 ```
 
 ### `isPOD`
@@ -38,7 +38,7 @@ var isValueInline: Bool
 Whether or not this type is a "plain old datatype"
 
 ``` swift
-var isPOD: Bool
+public var isPOD: Bool 
 ```
 
 ### `isBitwiseTakable`
@@ -46,7 +46,7 @@ var isPOD: Bool
 Whether or not this type is bitwise takable.
 
 ``` swift
-var isBitwiseTakable: Bool
+public var isBitwiseTakable: Bool 
 ```
 
 ### `hasEnumWitnesses`
@@ -55,7 +55,7 @@ Whether or not this value witness table has enum witnesses. This is only
 true for enum and optional metadata.
 
 ``` swift
-var hasEnumWitnesses: Bool
+public var hasEnumWitnesses: Bool 
 ```
 
 ### `isIncomplete`
@@ -63,5 +63,5 @@ var hasEnumWitnesses: Bool
 Whether or not this value witness table is incomplete.
 
 ``` swift
-var isIncomplete: Bool
+public var isIncomplete: Bool 
 ```

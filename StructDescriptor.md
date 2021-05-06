@@ -3,7 +3,7 @@
 A struct descriptor that describes some structure context.
 
 ``` swift
-public struct StructDescriptor: TypeContextDescriptor, LayoutWrapper
+public struct StructDescriptor: TypeContextDescriptor, LayoutWrapper 
 ```
 
 ABI Stability: Stable since the following
@@ -16,7 +16,7 @@ ABI Stability: Stable since the following
 
 ## Inheritance
 
-`LayoutWrapper`, [`TypeContextDescriptor`](./TypeContextDescriptor)
+[`TypeContextDescriptor`](./TypeContextDescriptor), [`LayoutWrapper`](./LayoutWrapper)
 
 ## Properties
 
@@ -25,7 +25,7 @@ ABI Stability: Stable since the following
 Backing context descriptor pointer.
 
 ``` swift
-let ptr: UnsafeRawPointer
+public let ptr: UnsafeRawPointer
 ```
 
 ### `numFields`
@@ -33,7 +33,7 @@ let ptr: UnsafeRawPointer
 The number of stored properties this struct defines.
 
 ``` swift
-var numFields: Int
+public var numFields: Int 
 ```
 
 ### `fieldOffsetVectorOffset`
@@ -46,7 +46,7 @@ let fieldOffsetVector = metadataPtr + MemoryLayout<Int>.size \* 2
 // stored offset for a specific field at index i.
 
 ``` swift
-var fieldOffsetVectorOffset: Int
+public var fieldOffsetVectorOffset: Int 
 ```
 
 ### `foreignMetadataInitialization`
@@ -55,7 +55,7 @@ The foreign metadata initialization info for this struct metadata, if it
 has any.
 
 ``` swift
-var foreignMetadataInitialization: ForeignMetadataInitialization?
+public var foreignMetadataInitialization: ForeignMetadataInitialization? 
 ```
 
 ### `singletonMetadataInitialization`
@@ -64,5 +64,5 @@ The singleton metadata initialization info for this struct metadata, if it
 has any.
 
 ``` swift
-var singletonMetadataInitialization: SingletonMetadataInitialization?
+public var singletonMetadataInitialization: SingletonMetadataInitialization? 
 ```

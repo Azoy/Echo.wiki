@@ -4,7 +4,7 @@ A metadata response is the return type for some runtime functions that
 either produce metadata or check it.
 
 ``` swift
-public struct MetadataResponse
+public struct MetadataResponse 
 ```
 
 ## Properties
@@ -14,7 +14,7 @@ public struct MetadataResponse
 The type for the metadata requested.
 
 ``` swift
-let type: Any.Type
+public let type: Any.Type
 ```
 
 ### `metadata`
@@ -22,7 +22,7 @@ let type: Any.Type
 The metadata requested.
 
 ``` swift
-var metadata: Metadata
+public var metadata: Metadata 
 ```
 
 ### `state`
@@ -30,5 +30,5 @@ var metadata: Metadata
 The metadata state of the returned metadata record.
 
 ``` swift
-var state: MetadataState
+public var state: MetadataState 
 ```

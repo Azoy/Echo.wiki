@@ -3,7 +3,11 @@
 Allocates a new reference counted class instance.
 
 ``` swift
-public func swift_allocObject(for type: ClassMetadata, size: Int, alignment: Int) -> UnsafeRawPointer
+public func swift_allocObject(
+  for type: ClassMetadata,
+  size: Int,
+  alignment: Int
+) -> UnsafeRawPointer 
 ```
 
 ## Parameters

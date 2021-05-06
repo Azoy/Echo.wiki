@@ -3,7 +3,7 @@
 The metadata structure that represents a `class` type in Swift.
 
 ``` swift
-public struct ClassMetadata: TypeMetadata, LayoutWrapper
+public struct ClassMetadata: TypeMetadata, LayoutWrapper 
 ```
 
 ABI Stability: Stable since the following
@@ -16,7 +16,7 @@ ABI Stability: Stable since the following
 
 ## Inheritance
 
-`LayoutWrapper`, [`TypeMetadata`](./TypeMetadata)
+[`TypeMetadata`](./TypeMetadata), [`LayoutWrapper`](./LayoutWrapper)
 
 ## Properties
 
@@ -25,7 +25,7 @@ ABI Stability: Stable since the following
 Backing class metadata pointer.
 
 ``` swift
-let ptr: UnsafeRawPointer
+public let ptr: UnsafeRawPointer
 ```
 
 ### `descriptor`
@@ -33,7 +33,7 @@ let ptr: UnsafeRawPointer
 The class context descriptor that describes this class.
 
 ``` swift
-var descriptor: ClassDescriptor
+public var descriptor: ClassDescriptor 
 ```
 
 ### `isaPointer`
@@ -41,7 +41,7 @@ var descriptor: ClassDescriptor
 The Objective-C ISA pointer, if it has one.
 
 ``` swift
-var isaPointer: UnsafeRawPointer?
+public var isaPointer: UnsafeRawPointer? 
 ```
 
 ### `superclassType`
@@ -50,7 +50,7 @@ The superclass type that this class inherits from, if it inherits one at
 all.
 
 ``` swift
-var superclassType: Any.Type?
+public var superclassType: Any.Type? 
 ```
 
 ### `superclassMetadata`
@@ -59,7 +59,7 @@ The superclass type metadata that this class inherits from, it it inherits
 one at all.
 
 ``` swift
-var superclassMetadata: ClassMetadata?
+public var superclassMetadata: ClassMetadata? 
 ```
 
 ### `classAddressPoint`
@@ -67,7 +67,7 @@ var superclassMetadata: ClassMetadata?
 The offset of the address point within the class.
 
 ``` swift
-var classAddressPoint: Int
+public var classAddressPoint: Int 
 ```
 
 ### `flags`
@@ -75,7 +75,7 @@ var classAddressPoint: Int
 The specific flags that describe this class metadata.
 
 ``` swift
-var flags: Flags
+public var flags: Flags 
 ```
 
 ### `classSize`
@@ -83,7 +83,7 @@ var flags: Flags
 The size of the class including headers and suffixes.
 
 ``` swift
-var classSize: Int
+public var classSize: Int 
 ```
 
 ### `isSwiftClass`
@@ -91,7 +91,7 @@ var classSize: Int
 Whether or not this class was defined in Swift.
 
 ``` swift
-var isSwiftClass: Bool
+public var isSwiftClass: Bool 
 ```
 
 ### `instanceAddressPoint`
@@ -99,7 +99,7 @@ var isSwiftClass: Bool
 The address point for instances of this type.
 
 ``` swift
-var instanceAddressPoint: Int
+public var instanceAddressPoint: Int 
 ```
 
 ### `instanceSize`
@@ -107,7 +107,7 @@ var instanceAddressPoint: Int
 The required size of instances of this type.
 
 ``` swift
-var instanceSize: Int
+public var instanceSize: Int 
 ```
 
 ### `instanceAlignmentMask`
@@ -115,7 +115,7 @@ var instanceSize: Int
 The alignment mask of the address point for instances of this type.
 
 ``` swift
-var instanceAlignmentMask: Int
+public var instanceAlignmentMask: Int 
 ```
 
 ### `fieldOffsets`
@@ -123,5 +123,5 @@ var instanceAlignmentMask: Int
 An array of field offsets for this class's stored representation.
 
 ``` swift
-var fieldOffsets: [Int]
+public var fieldOffsets: [Int] 
 ```

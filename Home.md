@@ -1,5 +1,42 @@
 # Types
 
+  - [ContextDescriptorKind](./ContextDescriptorKind):
+    A discriminator to determine what type of context a descriptor is.
+  - [FieldDescriptor.Kind](./FieldDescriptor_Kind):
+    A discriminator to determine what type of context this field descriptor
+    is describing.
+  - [GenericParameterKind](./GenericParameterKind):
+    A discriminator to determine what type of parameter a generic parameter is.
+  - [GenericRequirementKind](./GenericRequirementKind):
+    A discriminator to determine what kind of requirement a generic requirement
+    is.
+  - [GenericRequirementLayoutKind](./GenericRequirementLayoutKind):
+    A discriminator to determine what layout a layout requirement has.
+  - [MethodDescriptor.Kind](./MethodDescriptor_Kind):
+    A discriminator to indicate what kind of method a method descriptor is.
+  - [ProtocolRequirement.Kind](./ProtocolRequirement_Kind):
+    A discriminator to determine what kind of protocol requirement this is.
+  - [ReferenceStorageKind](./ReferenceStorageKind):
+    A discriminator to determine what kind of reference storage modifier a field
+    is.
+  - [MetadataInitializationKind](./MetadataInitializationKind):
+    A discriminator to determine what kind of initialization this metadata goes
+    through, if any.
+  - [TypeReferenceKind](./TypeReferenceKind):
+    The type of reference this is to some type.
+  - [MetadataKind](./MetadataKind):
+    A discriminator that determines what type of metadata this is.
+  - [MetadataState](./MetadataState):
+    The public and current state of a metadata record.
+  - [SpecialProtocol](./SpecialProtocol):
+    A discriminator to determine the special protocolness of an existential.
+  - [FunctionConvention](./FunctionConvention):
+    A discriminator to determine what calling convention a function has.
+  - [ValueOwnership](./ValueOwnership):
+    A discriminator to determine what the ownership rules are (currently) for
+    a function parameter.
+  - [KnownMetadata](./KnownMetadata)
+  - [KnownMetadata.Builtin](./KnownMetadata_Builtin)
   - [AnonymousDescriptor](./AnonymousDescriptor):
     An anonymous descriptor describes a context which is anonymous, like a
     function or a private declaration will have an anonymous parent context.
@@ -20,48 +57,24 @@
     Bounds for metadata objects.
   - [AnonymousDescriptor.Flags](./AnonymousDescriptor_Flags):
     The specific flags that describe an anonymous descriptor.
-  - [ContextDescriptorKind](./ContextDescriptorKind):
-    A discriminator to determine what type of context a descriptor is.
   - [ContextDescriptorFlags](./ContextDescriptorFlags):
     The flags which describe a context descriptor.
-  - [FieldDescriptor.Kind](./FieldDescriptor_Kind):
-    A discriminator to determine what type of context this field descriptor
-    is describing.
   - [FieldRecord.Flags](./FieldRecord_Flags):
     The flags which describe a field record.
   - [GenericMetadataPattern.Flags](./GenericMetadataPattern_Flags):
     Flags that describe this generic metadata pattern.
-  - [GenericParameterKind](./GenericParameterKind):
-    A discriminator to determine what type of parameter a generic parameter is.
   - [GenericParameterDescriptor](./GenericParameterDescriptor):
     The flags that describe a generic parameter.
-  - [GenericRequirementKind](./GenericRequirementKind):
-    A discriminator to determine what kind of requirement a generic requirement
-    is.
   - [GenericRequirementDescriptor.Flags](./GenericRequirementDescriptor_Flags):
     The flags that describe a generic requirement.
-  - [GenericRequirementLayoutKind](./GenericRequirementLayoutKind):
-    A discriminator to determine what layout a layout requirement has.
   - [MethodDescriptor.Flags](./MethodDescriptor_Flags):
     Flags that describe a method descriptor.
-  - [MethodDescriptor.Kind](./MethodDescriptor_Kind):
-    A discriminator to indicate what kind of method a method descriptor is.
   - [ProtocolDescriptor.Flags](./ProtocolDescriptor_Flags):
     The flags that describe a protocol descriptor.
   - [ProtocolRequirement.Flags](./ProtocolRequirement_Flags):
     The flags that describe a protocol requirement.
-  - [ProtocolRequirement.Kind](./ProtocolRequirement_Kind):
-    A discriminator to determine what kind of protocol requirement this is.
-  - [ReferenceStorageKind](./ReferenceStorageKind):
-    A discriminator to determine what kind of reference storage modifier a field
-    is.
   - [TypeContextDescriptorFlags](./TypeContextDescriptorFlags):
     The flags which describe a type's context descriptor.
-  - [MetadataInitializationKind](./MetadataInitializationKind):
-    A discriminator to determine what kind of initialization this metadata goes
-    through, if any.
-  - [TypeReferenceKind](./TypeReferenceKind):
-    The type of reference this is to some type.
   - [EnumDescriptor](./EnumDescriptor):
     An enum descriptor that describes some enum context.
   - [ExtensionDescriptor](./ExtensionDescriptor):
@@ -133,25 +146,14 @@
   - [MetadataResponse](./MetadataResponse):
     A metadata response is the return type for some runtime functions that
     either produce metadata or check it.
-  - [MetadataKind](./MetadataKind):
-    A discriminator that determines what type of metadata this is.
-  - [MetadataState](./MetadataState):
-    The public and current state of a metadata record.
   - [ClassMetadata.Flags](./ClassMetadata_Flags):
     The flags that describe some class metadata.
   - [ExistentialMetadata.Flags](./ExistentialMetadata_Flags):
     The flags that describe some existential metadata.
-  - [SpecialProtocol](./SpecialProtocol):
-    A discriminator to determine the special protocolness of an existential.
   - [FunctionMetadata.Flags](./FunctionMetadata_Flags):
     The flags that describe some function metadata.
-  - [FunctionConvention](./FunctionConvention):
-    A discriminator to determine what calling convention a function has.
   - [FunctionMetadata.ParamFlags](./FunctionMetadata_ParamFlags):
     The flags that represent some function parameter.
-  - [ValueOwnership](./ValueOwnership):
-    A discriminator to determine what the ownership rules are (currently) for
-    a function parameter.
   - [ValueWitnessTable.Flags](./ValueWitnessTable_Flags):
     The flags that describe some value witness table.
   - [MetatypeMetadata](./MetatypeMetadata):
@@ -199,8 +201,6 @@
   - [HeapObject](./HeapObject):
     Some object whose value is being stored on the heap and is being reference
     counted by the Swift runtime.
-  - [KnownMetadata](./KnownMetadata)
-  - [KnownMetadata.Builtin](./KnownMetadata_Builtin)
   - [ConformanceDescriptor.Flags](./ConformanceDescriptor_Flags):
     The flags that describe a conformance to a protocol for a type.
   - [WitnessTable](./WitnessTable):
